@@ -1,0 +1,41 @@
+\begin{table}
+\caption{滴滴数据集拼车匹配算法性能}
+\label{tab:didi-carpool-result}
+\begin{tabular}{lllllll}
+\toprule
+method & response & success & wait_s & runtime_ms & runtime_norm & objective \\
+\midrule
+PoolGreedy & 0.819 & 0.622 & 151.552 & 26.485 & 0.000 & 165.614 \\
+PoolKM & 0.819 & 0.721 & 114.200 & 151.419 & 1.000 & 245.153 \\
+PoolGS & 0.820 & 0.694 & 122.673 & 60.716 & 0.276 & 241.879 \\
+RL-Selector-Warm & 0.819 & 0.720 & 114.845 & 146.752 & 0.956 & 245.169 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+
+\begin{table}
+\caption{滴滴数据集拼车Oracle Gap分析}
+\label{tab:didi-carpool-oracle}
+\begin{tabular}{llllllllllll}
+\toprule
+oracle_objective & best_fixed & best_fixed_objective & rl_objective & relative_oracle_gap & oracle_PoolGreedy & oracle_PoolKM & oracle_PoolGS & rl_select_PoolGreedy & rl_select_PoolKM & rl_select_PoolGS & oracle_accuracy \\
+\midrule
+245.169 & PoolKM & 245.153 & 245.169 & 0.000 & 0.000 & 0.940 & 0.060 & 0.000 & 0.940 & 0.060 & 1.000 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+
+\begin{table}
+\caption{滴滴数据集拼车耐心实验}
+\label{tab:didi-carpool-patience}
+\begin{tabular}{rllllll}
+\toprule
+patience_known & response & success & wait_s & runtime_ms & runtime_norm & objective \\
+\midrule
+False & 0.819 & 0.720 & 114.895 & 146.110 & 0.952 & 245.150 \\
+True & 0.822 & 0.746 & 85.835 & 116.080 & 0.757 & 301.711 \\
+\bottomrule
+\end{tabular}
+\end{table}

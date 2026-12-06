@@ -1,0 +1,6 @@
+scenario,PoolGreedy,PoolKM,PoolGS,oracle_accuracy
+balanced_3,0.0,0.52,0.48,0.982
+balanced_5,0.0,0.512,0.488,0.97
+balanced_10,0.004,0.58,0.416,0.984
+peak,0.0,0.446,0.554,0.978
+offpeak,0.002,0.466,0.532,0.972

@@ -1,0 +1,13 @@
+arrival_rate,model,avg_runtime_ms
+3,Greedy,12.91
+3,KM,134.93
+3,GS,18.14
+3,RL-Selector,103.94
+5,Greedy,24.28
+5,KM,513.1
+5,GS,33.03
+5,RL-Selector,348.43
+10,Greedy,82.04
+10,KM,4411.53
+10,GS,108.66
+10,RL-Selector,3222.76

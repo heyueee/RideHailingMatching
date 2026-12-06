@@ -1,0 +1,1807 @@
+[
+  {
+    "source": "真实实验-NYC数据集/latex/nyc_yellow_2026_04_lambda5000_section.tex",
+    "destination": "results_thesis/真实实验-NYC数据集/latex/nyc_yellow_2026_04_lambda5000_section.tex",
+    "sha256": "05d315bb13e5f939b95edd91e10aab69304870e5dc4ff5e136b7ba4f0784d25c"
+  },
+  {
+    "source": "真实实验-NYC数据集/docs/README.md",
+    "destination": "results_thesis/真实实验-NYC数据集/docs/README.md",
+    "sha256": "8272f8831a065d0754f99b377dc6ae8302a0e6b0a40f0fe0b5ca8a4f8ec86edd"
+  },
+  {
+    "source": "真实实验-NYC数据集/configs/nyc_yellow_2026_04_lambda5000_config.json",
+    "destination": "results_thesis/真实实验-NYC数据集/configs/nyc_yellow_2026_04_lambda5000_config.json",
+    "sha256": "c11697eaa458a1bc467b4b226fcc136af48d5f4636a0f92a0ed299a89181e5c6"
+  },
+  {
+    "source": "真实实验-NYC数据集/data/nyc_yellow_2026_04_lambda5000_window_results.csv",
+    "destination": "results_thesis/真实实验-NYC数据集/data/nyc_yellow_2026_04_lambda5000_window_results.csv",
+    "sha256": "8e569de6b9a304dd8d1a50591428f393f7b9a27e5234fc5cb6694124fcc8156f"
+  },
+  {
+    "source": "真实实验-NYC数据集/data/nyc_yellow_2026_04_lambda5000_rl_action_distribution.csv",
+    "destination": "results_thesis/真实实验-NYC数据集/data/nyc_yellow_2026_04_lambda5000_rl_action_distribution.csv",
+    "sha256": "5d5a5996607c9618dc4ce38db1d1a449bbbbf9896f520341b3fa8fbe111b06b9"
+  },
+  {
+    "source": "真实实验-NYC数据集/data/nyc_yellow_2026_04_lambda5000_summary.csv",
+    "destination": "results_thesis/真实实验-NYC数据集/data/nyc_yellow_2026_04_lambda5000_summary.csv",
+    "sha256": "ac50010bcc915590f58d2e6937066ba9c935cf1f5b40649a138c2d8de084b22b"
+  },
+  {
+    "source": "真实实验-滴滴拼车和耐心/docs/README.md",
+    "destination": "results_thesis/真实实验-滴滴拼车和耐心/docs/README.md",
+    "sha256": "3911f32cf8d49ed061fa68f77d92a25b3786b90d1549a87ca520290cc0eb829b"
+  },
+  {
+    "source": "真实实验-滴滴拼车和耐心/docs/latex_tables.tex",
+    "destination": "results_thesis/真实实验-滴滴拼车和耐心/docs/latex_tables.tex",
+    "sha256": "c1fe0e65a0525a100cc7a7e80e72d548e4189aa3a66e6b1f0ea00269f1cca7ae"
+  },
+  {
+    "source": "真实实验-滴滴拼车和耐心/results/training_rewards.csv",
+    "destination": "results_thesis/真实实验-滴滴拼车和耐心/results/training_rewards.csv",
+    "sha256": "c43b5fe2856bbb2e3543e52c4ecc2e5987fd194fe61e5f64d05b0c6725d781f1"
+  },
+  {
+    "source": "真实实验-滴滴拼车和耐心/results/patience_unknown_window_results.csv",
+    "destination": "results_thesis/真实实验-滴滴拼车和耐心/results/patience_unknown_window_results.csv",
+    "sha256": "58a798bbedb2a32e2b70e4a75469a07a39876f979866fb6aaf343dc6836d06d6"
+  },
+  {
+    "source": "真实实验-滴滴拼车和耐心/results/RL_Selector_Warm_window_results.csv",
+    "destination": "results_thesis/真实实验-滴滴拼车和耐心/results/RL_Selector_Warm_window_results.csv",
+    "sha256": "89d171a8ea061d85bf00ff4ff58e4dd806bdeb8ec4f022dbf79c6808e933509b"
+  },
+  {
+    "source": "真实实验-滴滴拼车和耐心/results/PoolGreedy_window_results.csv",
+    "destination": "results_thesis/真实实验-滴滴拼车和耐心/results/PoolGreedy_window_results.csv",
+    "sha256": "3f2e755b550e20b76647f0f9e90bbc93ed6a2eaae5246bb6d4aa78a4dac08e15"
+  },
+  {
+    "source": "真实实验-滴滴拼车和耐心/results/patience_known_window_results.csv",
+    "destination": "results_thesis/真实实验-滴滴拼车和耐心/results/patience_known_window_results.csv",
+    "sha256": "d14f52a6fe10b541bee1ecfa00ebdcd8979a651c433bb332538ea0f13bde64a6"
+  },
+  {
+    "source": "真实实验-滴滴拼车和耐心/results/didi_carpool_method_summary.csv",
+    "destination": "results_thesis/真实实验-滴滴拼车和耐心/results/didi_carpool_method_summary.csv",
+    "sha256": "49e74815167c0dc878b4896916a15ba27aeff9f5cafe363b2bd0f0925ec19be6"
+  },
+  {
+    "source": "真实实验-滴滴拼车和耐心/results/didi_carpool_patience_comparison.csv",
+    "destination": "results_thesis/真实实验-滴滴拼车和耐心/results/didi_carpool_patience_comparison.csv",
+    "sha256": "e71a6c8197d28b66d827babeafcd4a3dcc71e7ab8867bab08dcfe822e5165000"
+  },
+  {
+    "source": "真实实验-滴滴拼车和耐心/results/didi_carpool_daily_summary.csv",
+    "destination": "results_thesis/真实实验-滴滴拼车和耐心/results/didi_carpool_daily_summary.csv",
+    "sha256": "a890e25f3f6d84a0fed46b92ce2b57cabc9adcde8aab3adb884f002c2f1b5e3e"
+  },
+  {
+    "source": "真实实验-滴滴拼车和耐心/results/PoolGS_window_results.csv",
+    "destination": "results_thesis/真实实验-滴滴拼车和耐心/results/PoolGS_window_results.csv",
+    "sha256": "6c261253f8c631ad083e7cfda9c2c1114684f15a821fae501a92103fa5a0a4c2"
+  },
+  {
+    "source": "真实实验-滴滴拼车和耐心/results/action_probabilities.csv",
+    "destination": "results_thesis/真实实验-滴滴拼车和耐心/results/action_probabilities.csv",
+    "sha256": "b4a4733033ca3e62e0cab1ee14870b8b270bc01d8d50797956e324415bdf7465"
+  },
+  {
+    "source": "真实实验-滴滴拼车和耐心/results/PoolKM_window_results.csv",
+    "destination": "results_thesis/真实实验-滴滴拼车和耐心/results/PoolKM_window_results.csv",
+    "sha256": "8b034deef411e527d0ff2d53bf3e72a34caa2bc442c5afb437889e812541216e"
+  },
+  {
+    "source": "真实实验-滴滴拼车和耐心/results/didi_carpool_oracle_gap.csv",
+    "destination": "results_thesis/真实实验-滴滴拼车和耐心/results/didi_carpool_oracle_gap.csv",
+    "sha256": "3d47719ab42dcbe3a3bb221deb98f7530a9a6778fe7ab6ea2b9e5969cb35bf55"
+  },
+  {
+    "source": "真实实验-滴滴拼车和耐心/figures/didi_patience_known_convergence.png",
+    "destination": "figures/真实实验-滴滴拼车和耐心/figures/didi_patience_known_convergence.png",
+    "sha256": "fff954c634910ad8006afe070ab17273f8493320a2648856bb1c1e0eabf86d9e"
+  },
+  {
+    "source": "真实实验-滴滴拼车和耐心/figures/didi_patience_known_convergence.pdf",
+    "destination": "figures/真实实验-滴滴拼车和耐心/figures/didi_patience_known_convergence.pdf",
+    "sha256": "59a8036fabbe7460d7b2a9834fc88c39fb060929861f0f9c83e0a8de03cc00fe"
+  },
+  {
+    "source": "真实实验-滴滴拼车和耐心/figures/didi_carpool_arrival_pattern.png",
+    "destination": "figures/真实实验-滴滴拼车和耐心/figures/didi_carpool_arrival_pattern.png",
+    "sha256": "4a0f037c584bd44544ca82e74360c68650079f76cc012a5ab74a08ac0f1f8878"
+  },
+  {
+    "source": "真实实验-滴滴拼车和耐心/figures/didi_carpool_selection.png",
+    "destination": "figures/真实实验-滴滴拼车和耐心/figures/didi_carpool_selection.png",
+    "sha256": "4f43affe3fdcde267cabfed7671aad46aeb42d59076fca321f2e77047db2eed7"
+  },
+  {
+    "source": "真实实验-滴滴拼车和耐心/figures/didi_carpool_selection.pdf",
+    "destination": "figures/真实实验-滴滴拼车和耐心/figures/didi_carpool_selection.pdf",
+    "sha256": "742c74967ca6f1b03c8a78da61dae34fc6309c6a7bb65a4052ef12c564783e5d"
+  },
+  {
+    "source": "真实实验-滴滴拼车和耐心/figures/didi_carpool_arrival_pattern.pdf",
+    "destination": "figures/真实实验-滴滴拼车和耐心/figures/didi_carpool_arrival_pattern.pdf",
+    "sha256": "d159888662ab787f98cb71a17176050bb632c6b9b8708d65c6a3e06e63038046"
+  },
+  {
+    "source": "真实实验-滴滴拼车和耐心/figures/didi_carpool_convergence.pdf",
+    "destination": "figures/真实实验-滴滴拼车和耐心/figures/didi_carpool_convergence.pdf",
+    "sha256": "ed3ffb2b2bb52e49135cca1e169983fa770b5f47dadbece011751e0a11a5702d"
+  },
+  {
+    "source": "真实实验-滴滴拼车和耐心/figures/didi_patience_unknown_convergence.png",
+    "destination": "figures/真实实验-滴滴拼车和耐心/figures/didi_patience_unknown_convergence.png",
+    "sha256": "a135ce686d7144d59ae1869df67ad3cf9a0a25c62f442fc071d679e9dd124e96"
+  },
+  {
+    "source": "真实实验-滴滴拼车和耐心/figures/didi_patience_unknown_convergence.pdf",
+    "destination": "figures/真实实验-滴滴拼车和耐心/figures/didi_patience_unknown_convergence.pdf",
+    "sha256": "d66057ba6fac3ca73081c1f1bcee37a905aae2da23c0df558a01dde5c5e99f20"
+  },
+  {
+    "source": "真实实验-滴滴拼车和耐心/figures/didi_carpool_convergence.png",
+    "destination": "figures/真实实验-滴滴拼车和耐心/figures/didi_carpool_convergence.png",
+    "sha256": "6a6f60297df1cae7ee26137d91fe18682f3dce73ddfb12ec78ab235a2dd95888"
+  },
+  {
+    "source": "真实实验-滴滴拼车和耐心/figures/didi_carpool_objective_comparison.png",
+    "destination": "figures/真实实验-滴滴拼车和耐心/figures/didi_carpool_objective_comparison.png",
+    "sha256": "f0e13ca605b5376831a29efe62f9dfe12ecba426556c0671cafc1a1348bda5e2"
+  },
+  {
+    "source": "真实实验-滴滴拼车和耐心/figures/didi_carpool_objective_comparison.pdf",
+    "destination": "figures/真实实验-滴滴拼车和耐心/figures/didi_carpool_objective_comparison.pdf",
+    "sha256": "6a15281fc35cb0035a0d46857fe068fc89a0cbb428a7d8d0d4c7302803440eaf"
+  },
+  {
+    "source": "真实实验-滴滴拼车和耐心/figures/didi_patience_known_selection.pdf",
+    "destination": "figures/真实实验-滴滴拼车和耐心/figures/didi_patience_known_selection.pdf",
+    "sha256": "5c391f922ecbd6bd5a867342ee6040e1b9e9b9252cef8fff107303620bce5a53"
+  },
+  {
+    "source": "真实实验-滴滴拼车和耐心/figures/didi_carpool_patience_objective.pdf",
+    "destination": "figures/真实实验-滴滴拼车和耐心/figures/didi_carpool_patience_objective.pdf",
+    "sha256": "d91bd7d09a0c6065d35a2913734b080799844a8a2df1da5bd712a08ceaf18149"
+  },
+  {
+    "source": "真实实验-滴滴拼车和耐心/figures/didi_carpool_patience_objective.png",
+    "destination": "figures/真实实验-滴滴拼车和耐心/figures/didi_carpool_patience_objective.png",
+    "sha256": "7e76846d288425740010e8423fdb7c3e7ff3dfe923438f274965333825f2c95b"
+  },
+  {
+    "source": "真实实验-滴滴拼车和耐心/figures/didi_patience_known_selection.png",
+    "destination": "figures/真实实验-滴滴拼车和耐心/figures/didi_patience_known_selection.png",
+    "sha256": "b02d0c086cf5858185cbeaa3c770863eed6e15d8f125f94cf50b01424b7bad44"
+  },
+  {
+    "source": "真实实验-滴滴拼车和耐心/figures/didi_patience_unknown_selection.png",
+    "destination": "figures/真实实验-滴滴拼车和耐心/figures/didi_patience_unknown_selection.png",
+    "sha256": "f5d0d1bb34834d1c6c9332b51017fa1548c85ac55665372157321265b5a96ce9"
+  },
+  {
+    "source": "真实实验-滴滴拼车和耐心/figures/didi_patience_unknown_selection.pdf",
+    "destination": "figures/真实实验-滴滴拼车和耐心/figures/didi_patience_unknown_selection.pdf",
+    "sha256": "df7797e8367d4030385506da8386630e827d6877a0dd7b19949d5a6643403dba"
+  },
+  {
+    "source": "真实实验-滴滴拼车和耐心/configs/config.json",
+    "destination": "results_thesis/真实实验-滴滴拼车和耐心/configs/config.json",
+    "sha256": "ba9bdb179ce8259f896dfd589fa90e6872371aa1df1b6051146e93eb5e55e1ae"
+  },
+  {
+    "source": "真实实验-滴滴拼车和耐心/processed/raw_daily_hourly_summary.csv",
+    "destination": "results_thesis/真实实验-滴滴拼车和耐心/processed/raw_daily_hourly_summary.csv",
+    "sha256": "dd645f9d8b1787cc659e1a94ff380fe5d476c61f2074cebe6272f17f793eba77"
+  },
+  {
+    "source": "真实实验-滴滴拼车和耐心/processed/driver_scale.txt",
+    "destination": "results_thesis/真实实验-滴滴拼车和耐心/processed/driver_scale.txt",
+    "sha256": "c18ba32fa757c698894534e5766a5b76f293a7ba93c718ce917ee95cbf5ffb13"
+  },
+  {
+    "source": "真实实验-滴滴拼车和耐心/processed/hourly_supply_demand_windows.csv",
+    "destination": "results_thesis/真实实验-滴滴拼车和耐心/processed/hourly_supply_demand_windows.csv",
+    "sha256": "9d374331f3dd8ce180bf86b432a7949708ca195aa111eb88de1315b8f34f5858"
+  },
+  {
+    "source": "真实实验-滴滴拼车和耐心/raw/滴滴平台成都2016八月一周的出租车数据/demand_2016.08.13_510100_.csv",
+    "destination": "results_thesis/真实实验-滴滴拼车和耐心/raw/滴滴平台成都2016八月一周的出租车数据/demand_2016.08.13_510100_.csv",
+    "sha256": "e28cb01f7c2ee3203ecb1fa5331839dbfeb841e6b4036ee4c3f2cfaee08dca71"
+  },
+  {
+    "source": "真实实验-滴滴拼车和耐心/raw/滴滴平台成都2016八月一周的出租车数据/satisfy_2016.08.11_510100_.csv",
+    "destination": "results_thesis/真实实验-滴滴拼车和耐心/raw/滴滴平台成都2016八月一周的出租车数据/satisfy_2016.08.11_510100_.csv",
+    "sha256": "89e796b4018872dfbcc7f01ba8cc77fddbaf2ef0f87b3af4048b4a35fc1ed084"
+  },
+  {
+    "source": "真实实验-滴滴拼车和耐心/raw/滴滴平台成都2016八月一周的出租车数据/distribute_2016.08.12_510100_.csv",
+    "destination": "results_thesis/真实实验-滴滴拼车和耐心/raw/滴滴平台成都2016八月一周的出租车数据/distribute_2016.08.12_510100_.csv",
+    "sha256": "2820f67831e9b5aaead16173dac3c50f07f637158596b070cc3fa442aea9c053"
+  },
+  {
+    "source": "真实实验-滴滴拼车和耐心/raw/滴滴平台成都2016八月一周的出租车数据/satisfy_2016.08.08_510100_.csv",
+    "destination": "results_thesis/真实实验-滴滴拼车和耐心/raw/滴滴平台成都2016八月一周的出租车数据/satisfy_2016.08.08_510100_.csv",
+    "sha256": "33ee7190ef03a5d8c9f8106f69561b68fdd8ee621ae8b6a203552477e773dd27"
+  },
+  {
+    "source": "真实实验-滴滴拼车和耐心/raw/滴滴平台成都2016八月一周的出租车数据/satisfy_2016.08.14_510100_.csv",
+    "destination": "results_thesis/真实实验-滴滴拼车和耐心/raw/滴滴平台成都2016八月一周的出租车数据/satisfy_2016.08.14_510100_.csv",
+    "sha256": "65992baed6eb2db905de9362ac930cd1bee69cf4d0e2b73e3d21d0a171155324"
+  },
+  {
+    "source": "真实实验-滴滴拼车和耐心/raw/滴滴平台成都2016八月一周的出租车数据/response_2016.08.12_510100_.csv",
+    "destination": "results_thesis/真实实验-滴滴拼车和耐心/raw/滴滴平台成都2016八月一周的出租车数据/response_2016.08.12_510100_.csv",
+    "sha256": "5ab7fe8a95ec34352e04b5b234076fd726f8b5171273d2e6d60156f48760013a"
+  },
+  {
+    "source": "真实实验-滴滴拼车和耐心/raw/滴滴平台成都2016八月一周的出租车数据/money_2016.08.13_510100_.csv",
+    "destination": "results_thesis/真实实验-滴滴拼车和耐心/raw/滴滴平台成都2016八月一周的出租车数据/money_2016.08.13_510100_.csv",
+    "sha256": "a124d0d44e87e4f22317963926c1168e2089453656820c87945ac1fcb7faacdc"
+  },
+  {
+    "source": "真实实验-滴滴拼车和耐心/raw/滴滴平台成都2016八月一周的出租车数据/demand_2016.08.09_510100_.csv",
+    "destination": "results_thesis/真实实验-滴滴拼车和耐心/raw/滴滴平台成都2016八月一周的出租车数据/demand_2016.08.09_510100_.csv",
+    "sha256": "eca4f2c562cd53532aefa849572cbdf587809e5848d46cf3e42758838d49de8e"
+  },
+  {
+    "source": "真实实验-滴滴拼车和耐心/raw/滴滴平台成都2016八月一周的出租车数据/money_2016.08.10_510100_.csv",
+    "destination": "results_thesis/真实实验-滴滴拼车和耐心/raw/滴滴平台成都2016八月一周的出租车数据/money_2016.08.10_510100_.csv",
+    "sha256": "902cafa9d661e752fee18f2e696fd931ae3564b12d5fcde9ce3e185184e022ff"
+  },
+  {
+    "source": "真实实验-滴滴拼车和耐心/raw/滴滴平台成都2016八月一周的出租车数据/response_2016.08.11_510100_.csv",
+    "destination": "results_thesis/真实实验-滴滴拼车和耐心/raw/滴滴平台成都2016八月一周的出租车数据/response_2016.08.11_510100_.csv",
+    "sha256": "36cb2855a0c0706d716b7219706ecf9011944a7feb354b4d3e3dde44a15504d6"
+  },
+  {
+    "source": "真实实验-滴滴拼车和耐心/raw/滴滴平台成都2016八月一周的出租车数据/distribute_2016.08.11_510100_.csv",
+    "destination": "results_thesis/真实实验-滴滴拼车和耐心/raw/滴滴平台成都2016八月一周的出租车数据/distribute_2016.08.11_510100_.csv",
+    "sha256": "ecd872142cce7353e6a5791454f3af8e8827360d95d343ef1a64755350f030a7"
+  },
+  {
+    "source": "真实实验-滴滴拼车和耐心/raw/滴滴平台成都2016八月一周的出租车数据/response_2016.08.14_510100_.csv",
+    "destination": "results_thesis/真实实验-滴滴拼车和耐心/raw/滴滴平台成都2016八月一周的出租车数据/response_2016.08.14_510100_.csv",
+    "sha256": "c0fb8f7c7eca9209ffbfffb13eba671642b43037ca46ecc80ec14a089a4bcdb6"
+  },
+  {
+    "source": "真实实验-滴滴拼车和耐心/raw/滴滴平台成都2016八月一周的出租车数据/satisfy_2016.08.12_510100_.csv",
+    "destination": "results_thesis/真实实验-滴滴拼车和耐心/raw/滴滴平台成都2016八月一周的出租车数据/satisfy_2016.08.12_510100_.csv",
+    "sha256": "cd557910376f122aec4b46589cffd048238d5893bd7692523f87637a0a1d1a0f"
+  },
+  {
+    "source": "真实实验-滴滴拼车和耐心/raw/滴滴平台成都2016八月一周的出租车数据/distribute_2016.08.08_510100_.csv",
+    "destination": "results_thesis/真实实验-滴滴拼车和耐心/raw/滴滴平台成都2016八月一周的出租车数据/distribute_2016.08.08_510100_.csv",
+    "sha256": "fd447cdb28479405b93bb5793400d4089de19ffd84a4f9184d7aec434de4c89b"
+  },
+  {
+    "source": "真实实验-滴滴拼车和耐心/raw/滴滴平台成都2016八月一周的出租车数据/distribute_2016.08.14_510100_.csv",
+    "destination": "results_thesis/真实实验-滴滴拼车和耐心/raw/滴滴平台成都2016八月一周的出租车数据/distribute_2016.08.14_510100_.csv",
+    "sha256": "dda86f2a48dcbfdd2622c9988b937ebeb9fbdf598afbcfac9d4eda2167f12814"
+  },
+  {
+    "source": "真实实验-滴滴拼车和耐心/raw/滴滴平台成都2016八月一周的出租车数据/response_2016.08.08_510100_.csv",
+    "destination": "results_thesis/真实实验-滴滴拼车和耐心/raw/滴滴平台成都2016八月一周的出租车数据/response_2016.08.08_510100_.csv",
+    "sha256": "c3c588a26de5af006c78d710e6b267aa2d2d23d1e148cae84c5b849d30e4842a"
+  },
+  {
+    "source": "真实实验-滴滴拼车和耐心/raw/滴滴平台成都2016八月一周的出租车数据/demand_2016.08.10_510100_.csv",
+    "destination": "results_thesis/真实实验-滴滴拼车和耐心/raw/滴滴平台成都2016八月一周的出租车数据/demand_2016.08.10_510100_.csv",
+    "sha256": "255b258c2b735b5f1c1fada5930275cc5de7849e15f051d723455c5fe3d096c0"
+  },
+  {
+    "source": "真实实验-滴滴拼车和耐心/raw/滴滴平台成都2016八月一周的出租车数据/money_2016.08.09_510100_.csv",
+    "destination": "results_thesis/真实实验-滴滴拼车和耐心/raw/滴滴平台成都2016八月一周的出租车数据/money_2016.08.09_510100_.csv",
+    "sha256": "73d9a3e726a2275cb5d9564f30e3ca6285cbec8ebe05e8b208c34a4ba752de74"
+  },
+  {
+    "source": "真实实验-滴滴拼车和耐心/raw/滴滴平台成都2016八月一周的出租车数据/money_2016.08.12_510100_.csv",
+    "destination": "results_thesis/真实实验-滴滴拼车和耐心/raw/滴滴平台成都2016八月一周的出租车数据/money_2016.08.12_510100_.csv",
+    "sha256": "f121bdcdc18a50fe17e01ed45ed9f7259fafc951eff626b149b61c063abd8ab0"
+  },
+  {
+    "source": "真实实验-滴滴拼车和耐心/raw/滴滴平台成都2016八月一周的出租车数据/response_2016.08.13_510100_.csv",
+    "destination": "results_thesis/真实实验-滴滴拼车和耐心/raw/滴滴平台成都2016八月一周的出租车数据/response_2016.08.13_510100_.csv",
+    "sha256": "93036e7a26d6c3a573eb2d18d62a970da2cc5cd139b2a6d2dc371e0241b9b85a"
+  },
+  {
+    "source": "真实实验-滴滴拼车和耐心/raw/滴滴平台成都2016八月一周的出租车数据/distribute_2016.08.13_510100_.csv",
+    "destination": "results_thesis/真实实验-滴滴拼车和耐心/raw/滴滴平台成都2016八月一周的出租车数据/distribute_2016.08.13_510100_.csv",
+    "sha256": "d5c8115c57fe5cdf461d5bdd31f9f3b0fb30c9239a55e66b19e18fccb13b85ac"
+  },
+  {
+    "source": "真实实验-滴滴拼车和耐心/raw/滴滴平台成都2016八月一周的出租车数据/satisfy_2016.08.09_510100_.csv",
+    "destination": "results_thesis/真实实验-滴滴拼车和耐心/raw/滴滴平台成都2016八月一周的出租车数据/satisfy_2016.08.09_510100_.csv",
+    "sha256": "be8067b493d2132e86271460686772252564676346d57ccac412bc71bc43d6e0"
+  },
+  {
+    "source": "真实实验-滴滴拼车和耐心/raw/滴滴平台成都2016八月一周的出租车数据/satisfy_2016.08.10_510100_.csv",
+    "destination": "results_thesis/真实实验-滴滴拼车和耐心/raw/滴滴平台成都2016八月一周的出租车数据/satisfy_2016.08.10_510100_.csv",
+    "sha256": "aa3fd2e939b13d619e1dcb1088e869e4c0a196cd5dd8c44d398ac661945251e5"
+  },
+  {
+    "source": "真实实验-滴滴拼车和耐心/raw/滴滴平台成都2016八月一周的出租车数据/demand_2016.08.12_510100_.csv",
+    "destination": "results_thesis/真实实验-滴滴拼车和耐心/raw/滴滴平台成都2016八月一周的出租车数据/demand_2016.08.12_510100_.csv",
+    "sha256": "3e3e8ef5e4620ad012d5e39c58d7a49a98626ada9aa1e5b426d10533c79697c5"
+  },
+  {
+    "source": "真实实验-滴滴拼车和耐心/raw/滴滴平台成都2016八月一周的出租车数据/money_2016.08.14_510100_.csv",
+    "destination": "results_thesis/真实实验-滴滴拼车和耐心/raw/滴滴平台成都2016八月一周的出租车数据/money_2016.08.14_510100_.csv",
+    "sha256": "036c58521e8f0456d7113f5dc2bb4f401cecf681a8e8f42bc0ec42f5905ac0a8"
+  },
+  {
+    "source": "真实实验-滴滴拼车和耐心/raw/滴滴平台成都2016八月一周的出租车数据/demand_2016.08.11_510100_.csv",
+    "destination": "results_thesis/真实实验-滴滴拼车和耐心/raw/滴滴平台成都2016八月一周的出租车数据/demand_2016.08.11_510100_.csv",
+    "sha256": "fe501342f70194a411a5d803a26818fa227014c3a7de7f65bd5146a9f218ef8c"
+  },
+  {
+    "source": "真实实验-滴滴拼车和耐心/raw/滴滴平台成都2016八月一周的出租车数据/money_2016.08.08_510100_.csv",
+    "destination": "results_thesis/真实实验-滴滴拼车和耐心/raw/滴滴平台成都2016八月一周的出租车数据/money_2016.08.08_510100_.csv",
+    "sha256": "d26931ce6301e87f127531ad593227c7deea4e00cbbdd01c34d9b587be825400"
+  },
+  {
+    "source": "真实实验-滴滴拼车和耐心/raw/滴滴平台成都2016八月一周的出租车数据/response_2016.08.09_510100_.csv",
+    "destination": "results_thesis/真实实验-滴滴拼车和耐心/raw/滴滴平台成都2016八月一周的出租车数据/response_2016.08.09_510100_.csv",
+    "sha256": "afdc079a5dd43b548ff19c8fb2700c9b99b64b1f11caca83adf001f084124ed1"
+  },
+  {
+    "source": "真实实验-滴滴拼车和耐心/raw/滴滴平台成都2016八月一周的出租车数据/satisfy_2016.08.13_510100_.csv",
+    "destination": "results_thesis/真实实验-滴滴拼车和耐心/raw/滴滴平台成都2016八月一周的出租车数据/satisfy_2016.08.13_510100_.csv",
+    "sha256": "de864a1a333226c310c03ec985d19a4e1f0182672eccfce5d2da28608a118d52"
+  },
+  {
+    "source": "真实实验-滴滴拼车和耐心/raw/滴滴平台成都2016八月一周的出租车数据/distribute_2016.08.09_510100_.csv",
+    "destination": "results_thesis/真实实验-滴滴拼车和耐心/raw/滴滴平台成都2016八月一周的出租车数据/distribute_2016.08.09_510100_.csv",
+    "sha256": "2bdc50f24a54f5070db17442ae92ff4f47d90656a044cdef5657ad0cc5202dd1"
+  },
+  {
+    "source": "真实实验-滴滴拼车和耐心/raw/滴滴平台成都2016八月一周的出租车数据/distribute_2016.08.10_510100_.csv",
+    "destination": "results_thesis/真实实验-滴滴拼车和耐心/raw/滴滴平台成都2016八月一周的出租车数据/distribute_2016.08.10_510100_.csv",
+    "sha256": "a615ca13f17cc84cbc43386c759355f95c4f0671a5c0bbf5131ee9c4d4dd42b8"
+  },
+  {
+    "source": "真实实验-滴滴拼车和耐心/raw/滴滴平台成都2016八月一周的出租车数据/response_2016.08.10_510100_.csv",
+    "destination": "results_thesis/真实实验-滴滴拼车和耐心/raw/滴滴平台成都2016八月一周的出租车数据/response_2016.08.10_510100_.csv",
+    "sha256": "a32594bcfd55e258578db667cf06dbfd7c94c58ab478c87e25c03f9590c4615d"
+  },
+  {
+    "source": "真实实验-滴滴拼车和耐心/raw/滴滴平台成都2016八月一周的出租车数据/demand_2016.08.08_510100_.csv",
+    "destination": "results_thesis/真实实验-滴滴拼车和耐心/raw/滴滴平台成都2016八月一周的出租车数据/demand_2016.08.08_510100_.csv",
+    "sha256": "14b151443e8cfc7dd4547b023be86fef8925f86380a11a72627fd4e2e0255a6d"
+  },
+  {
+    "source": "真实实验-滴滴拼车和耐心/raw/滴滴平台成都2016八月一周的出租车数据/money_2016.08.11_510100_.csv",
+    "destination": "results_thesis/真实实验-滴滴拼车和耐心/raw/滴滴平台成都2016八月一周的出租车数据/money_2016.08.11_510100_.csv",
+    "sha256": "82c3cbc6827208daa9343455fcad35116b1f230a5abffc451ed71af1defa6bdc"
+  },
+  {
+    "source": "真实实验-滴滴拼车和耐心/raw/滴滴平台成都2016八月一周的出租车数据/demand_2016.08.14_510100_.csv",
+    "destination": "results_thesis/真实实验-滴滴拼车和耐心/raw/滴滴平台成都2016八月一周的出租车数据/demand_2016.08.14_510100_.csv",
+    "sha256": "af229727d7e3627aa37e5167f4a0e8acce7975936b9e0eae738d26131bb201b7"
+  },
+  {
+    "source": "常规网约车-基础实验/latex/experiment_section.tex",
+    "destination": "results_thesis/常规网约车-基础实验/latex/experiment_section.tex",
+    "sha256": "4f89fe3c35f1e0848ce6c819ca976654147cb71df0d6f094afd41b812c2ff979"
+  },
+  {
+    "source": "常规网约车-基础实验/code/requirements.txt",
+    "destination": "results_thesis/常规网约车-基础实验/code/requirements.txt",
+    "sha256": "546d800d8d500aa5f019828de8884f6fa4f0d7c8ee553e26c49b540898614fb1"
+  },
+  {
+    "source": "常规网约车-基础实验/code/README_CODE.md",
+    "destination": "results_thesis/常规网约车-基础实验/code/README_CODE.md",
+    "sha256": "0de45332d7f3091cd322d9013c1794b34c7a7b44b37e6765ccc2b23c3d917156"
+  },
+  {
+    "source": "常规网约车-基础实验/docs/README.md",
+    "destination": "results_thesis/常规网约车-基础实验/docs/README.md",
+    "sha256": "ec90d238769a4f3c0ad10ac3a26c041aaeb34edc62d8e19a5e656c4182b79260"
+  },
+  {
+    "source": "常规网约车-基础实验/configs/experiment_config.json",
+    "destination": "results_thesis/常规网约车-基础实验/configs/experiment_config.json",
+    "sha256": "2fc27dfc8331d11c6d369cd0791a4681fc67c6584079b46555bd7ce606f68acd"
+  },
+  {
+    "source": "常规网约车-基础实验/data/combined_results.csv",
+    "destination": "results_thesis/常规网约车-基础实验/data/combined_results.csv",
+    "sha256": "60717d9a592faeb80a659a00bc3bd1e39496a152ec80e4b31d7cb077534aae00"
+  },
+  {
+    "source": "常规网约车-基础实验/data/runtime_results.csv",
+    "destination": "results_thesis/常规网约车-基础实验/data/runtime_results.csv",
+    "sha256": "ffd3c6c779554d1eef16d153961f92124166b5b4376f831daca51a14e4023ee1"
+  },
+  {
+    "source": "常规网约车-基础实验/data/summary_results.csv",
+    "destination": "results_thesis/常规网约车-基础实验/data/summary_results.csv",
+    "sha256": "97b12aecd561d699a2ba5a94c6ab1b491559ccd3fd3802db22b794bcf2217ba1"
+  },
+  {
+    "source": "常规网约车-时间惩罚消融实验/latex/ablation_section.tex",
+    "destination": "results_thesis/常规网约车-时间惩罚消融实验/latex/ablation_section.tex",
+    "sha256": "a0f5101bd7abad6fc44303409c53a5c8117b5ec70c35c12287f33315be2f4ea5"
+  },
+  {
+    "source": "常规网约车-时间惩罚消融实验/docs/README.md",
+    "destination": "results_thesis/常规网约车-时间惩罚消融实验/docs/README.md",
+    "sha256": "ccbe1476510ea6f7d88e89781cc5fde58443fa7203cf995399c4371fe4a537cd"
+  },
+  {
+    "source": "常规网约车-时间惩罚消融实验/configs/runtime_penalty_ablation_config.json",
+    "destination": "results_thesis/常规网约车-时间惩罚消融实验/configs/runtime_penalty_ablation_config.json",
+    "sha256": "abd48cc1374eb4289b419c744380a99ae207b449549f945303ae1f7326c7b66a"
+  },
+  {
+    "source": "常规网约车-时间惩罚消融实验/data/runtime_penalty_ablation_results.csv",
+    "destination": "results_thesis/常规网约车-时间惩罚消融实验/data/runtime_penalty_ablation_results.csv",
+    "sha256": "2d0613babc91eaf7a303f562b4f8f0894653eec336533aeb8b91793ec8c484eb"
+  },
+  {
+    "source": "常规网约车-时间惩罚消融实验/data/runtime_penalty_action_proportions.csv",
+    "destination": "results_thesis/常规网约车-时间惩罚消融实验/data/runtime_penalty_action_proportions.csv",
+    "sha256": "cd8ee277f403a13a13f214af552354d187b1f537255bc93c0dbd19f17590f3d4"
+  },
+  {
+    "source": "真实实验-滴滴常规网约车/docs/README.md",
+    "destination": "results_thesis/真实实验-滴滴常规网约车/docs/README.md",
+    "sha256": "5a2848fd0f5cc8ef4d185891db073bcfd6b5f7ba1fff84a3d9c3723fcddbb21e"
+  },
+  {
+    "source": "真实实验-滴滴常规网约车/docs/latex_tables.tex",
+    "destination": "results_thesis/真实实验-滴滴常规网约车/docs/latex_tables.tex",
+    "sha256": "d0d4b84a2da5457a1d8e114d1e72f2711b1d04437ac6364b0ec1c62ff37a2948"
+  },
+  {
+    "source": "真实实验-滴滴常规网约车/results/daily_performance_summary.csv",
+    "destination": "results_thesis/真实实验-滴滴常规网约车/results/daily_performance_summary.csv",
+    "sha256": "93973cbfb237290f1895b6bfa6eea98c2a1519124f5cf9303f19f8be1d2b0be4"
+  },
+  {
+    "source": "真实实验-滴滴常规网约车/results/rl_selector_warm_window_results.csv",
+    "destination": "results_thesis/真实实验-滴滴常规网约车/results/rl_selector_warm_window_results.csv",
+    "sha256": "5a5efdde0936a1ccc04a86720e25fa2df2a138d02aedfa9dbe5b976d40ac9bf6"
+  },
+  {
+    "source": "真实实验-滴滴常规网约车/results/fixed_algorithms_window_results.csv",
+    "destination": "results_thesis/真实实验-滴滴常规网约车/results/fixed_algorithms_window_results.csv",
+    "sha256": "3a44a2989a149e59865254670d35902c860a7b12e5153904be7127ae512f1763"
+  },
+  {
+    "source": "真实实验-滴滴常规网约车/results/hourly_performance_summary.csv",
+    "destination": "results_thesis/真实实验-滴滴常规网约车/results/hourly_performance_summary.csv",
+    "sha256": "89dcd576db39635ee9ff05cd6f41ed4ac50f0ba116c1e23f9f68bb1b8ff5ce01"
+  },
+  {
+    "source": "真实实验-滴滴常规网约车/results/didi_realdata_oracle_gap.csv",
+    "destination": "results_thesis/真实实验-滴滴常规网约车/results/didi_realdata_oracle_gap.csv",
+    "sha256": "1fcf87d54da33c41279f47d34055f57df2e2b02483224d559596fe30b78d8ec1"
+  },
+  {
+    "source": "真实实验-滴滴常规网约车/results/didi_realdata_method_summary.csv",
+    "destination": "results_thesis/真实实验-滴滴常规网约车/results/didi_realdata_method_summary.csv",
+    "sha256": "1a67cca7db0418f84026f2fcb591fa75b2d08789d4409cde96fb7fd9f761edab"
+  },
+  {
+    "source": "真实实验-滴滴常规网约车/results/didi_action_probabilities.csv",
+    "destination": "results_thesis/真实实验-滴滴常规网约车/results/didi_action_probabilities.csv",
+    "sha256": "c22087e7d1e4fe0e02b16b11699718cd8686ed9736eb8577973ce769295f6fb2"
+  },
+  {
+    "source": "真实实验-滴滴常规网约车/results/didi_training_rewards.csv",
+    "destination": "results_thesis/真实实验-滴滴常规网约车/results/didi_training_rewards.csv",
+    "sha256": "5ef8e8a2b89e5c36822822345a4c6cf9bd7476649c2d6af237ca61cd817d5d52"
+  },
+  {
+    "source": "真实实验-滴滴常规网约车/figures/didi_chengdu_objective_comparison.png",
+    "destination": "figures/真实实验-滴滴常规网约车/figures/didi_chengdu_objective_comparison.png",
+    "sha256": "91c4f4a6169f8544cf0e4ee0aa6390e32d834cd702dbe63fae51306633a759c7"
+  },
+  {
+    "source": "真实实验-滴滴常规网约车/figures/didi_chengdu_objective_comparison.pdf",
+    "destination": "figures/真实实验-滴滴常规网约车/figures/didi_chengdu_objective_comparison.pdf",
+    "sha256": "1bca568cb45cf0a01812cc98b86b128fbad20f2ca08a2569b2f188ac6e6c100d"
+  },
+  {
+    "source": "真实实验-滴滴常规网约车/figures/didi_chengdu_arrival_pattern.pdf",
+    "destination": "figures/真实实验-滴滴常规网约车/figures/didi_chengdu_arrival_pattern.pdf",
+    "sha256": "205b0e19f712839bb9588bc6cb583696557c14f90e62520d662db5877307b9ea"
+  },
+  {
+    "source": "真实实验-滴滴常规网约车/figures/didi_chengdu_arrival_pattern.png",
+    "destination": "figures/真实实验-滴滴常规网约车/figures/didi_chengdu_arrival_pattern.png",
+    "sha256": "d74002635a5d3ab07d9f5383d590890cf32567044890bf886f5a7e64de2d3fb3"
+  },
+  {
+    "source": "真实实验-滴滴常规网约车/figures/didi_chengdu_convergence.pdf",
+    "destination": "figures/真实实验-滴滴常规网约车/figures/didi_chengdu_convergence.pdf",
+    "sha256": "c515d4e66a9ee8acbfe2a7c3e928c10aeedb3a8f3bccb8e5da7706f1ad616762"
+  },
+  {
+    "source": "真实实验-滴滴常规网约车/figures/didi_chengdu_convergence.png",
+    "destination": "figures/真实实验-滴滴常规网约车/figures/didi_chengdu_convergence.png",
+    "sha256": "b9acbb0a9db8a43e3f170a37dc0e65bdae10dcad50803c0ca010bb46bdaed2ea"
+  },
+  {
+    "source": "真实实验-滴滴常规网约车/figures/didi_chengdu_selection.pdf",
+    "destination": "figures/真实实验-滴滴常规网约车/figures/didi_chengdu_selection.pdf",
+    "sha256": "046f13fb73336ebe516662822847ceccc05b6e205dd49fae4fcb832d67a19992"
+  },
+  {
+    "source": "真实实验-滴滴常规网约车/figures/didi_chengdu_selection.png",
+    "destination": "figures/真实实验-滴滴常规网约车/figures/didi_chengdu_selection.png",
+    "sha256": "580e12ed29058ed31d08565e29ef9cb30b3fa552d01f2c1e3d5ac2f58a656a7f"
+  },
+  {
+    "source": "真实实验-滴滴常规网约车/configs/config.json",
+    "destination": "results_thesis/真实实验-滴滴常规网约车/configs/config.json",
+    "sha256": "b3931d9c16856f1ab70949258a1391d09a41050a984f1239356bc6f6eadce7d0"
+  },
+  {
+    "source": "真实实验-滴滴常规网约车/processed/data_quality_summary.csv",
+    "destination": "results_thesis/真实实验-滴滴常规网约车/processed/data_quality_summary.csv",
+    "sha256": "f8318abe3f8b449b39ef3ba5fa5769f3b0bfaf545b438a15fe78e657705682e3"
+  },
+  {
+    "source": "真实实验-滴滴常规网约车/processed/hourly_supply_demand_windows.csv",
+    "destination": "results_thesis/真实实验-滴滴常规网约车/processed/hourly_supply_demand_windows.csv",
+    "sha256": "f9732c3288ff680aaf75e7809f8e2afc9a988585d8556931e6c6834379e398fb"
+  },
+  {
+    "source": "真实实验-滴滴常规网约车/raw/滴滴平台成都2016八月一周的出租车数据/demand_2016.08.13_510100_.csv",
+    "destination": "results_thesis/真实实验-滴滴常规网约车/raw/滴滴平台成都2016八月一周的出租车数据/demand_2016.08.13_510100_.csv",
+    "sha256": "e28cb01f7c2ee3203ecb1fa5331839dbfeb841e6b4036ee4c3f2cfaee08dca71"
+  },
+  {
+    "source": "真实实验-滴滴常规网约车/raw/滴滴平台成都2016八月一周的出租车数据/satisfy_2016.08.11_510100_.csv",
+    "destination": "results_thesis/真实实验-滴滴常规网约车/raw/滴滴平台成都2016八月一周的出租车数据/satisfy_2016.08.11_510100_.csv",
+    "sha256": "89e796b4018872dfbcc7f01ba8cc77fddbaf2ef0f87b3af4048b4a35fc1ed084"
+  },
+  {
+    "source": "真实实验-滴滴常规网约车/raw/滴滴平台成都2016八月一周的出租车数据/distribute_2016.08.12_510100_.csv",
+    "destination": "results_thesis/真实实验-滴滴常规网约车/raw/滴滴平台成都2016八月一周的出租车数据/distribute_2016.08.12_510100_.csv",
+    "sha256": "2820f67831e9b5aaead16173dac3c50f07f637158596b070cc3fa442aea9c053"
+  },
+  {
+    "source": "真实实验-滴滴常规网约车/raw/滴滴平台成都2016八月一周的出租车数据/satisfy_2016.08.08_510100_.csv",
+    "destination": "results_thesis/真实实验-滴滴常规网约车/raw/滴滴平台成都2016八月一周的出租车数据/satisfy_2016.08.08_510100_.csv",
+    "sha256": "33ee7190ef03a5d8c9f8106f69561b68fdd8ee621ae8b6a203552477e773dd27"
+  },
+  {
+    "source": "真实实验-滴滴常规网约车/raw/滴滴平台成都2016八月一周的出租车数据/satisfy_2016.08.14_510100_.csv",
+    "destination": "results_thesis/真实实验-滴滴常规网约车/raw/滴滴平台成都2016八月一周的出租车数据/satisfy_2016.08.14_510100_.csv",
+    "sha256": "65992baed6eb2db905de9362ac930cd1bee69cf4d0e2b73e3d21d0a171155324"
+  },
+  {
+    "source": "真实实验-滴滴常规网约车/raw/滴滴平台成都2016八月一周的出租车数据/response_2016.08.12_510100_.csv",
+    "destination": "results_thesis/真实实验-滴滴常规网约车/raw/滴滴平台成都2016八月一周的出租车数据/response_2016.08.12_510100_.csv",
+    "sha256": "5ab7fe8a95ec34352e04b5b234076fd726f8b5171273d2e6d60156f48760013a"
+  },
+  {
+    "source": "真实实验-滴滴常规网约车/raw/滴滴平台成都2016八月一周的出租车数据/money_2016.08.13_510100_.csv",
+    "destination": "results_thesis/真实实验-滴滴常规网约车/raw/滴滴平台成都2016八月一周的出租车数据/money_2016.08.13_510100_.csv",
+    "sha256": "a124d0d44e87e4f22317963926c1168e2089453656820c87945ac1fcb7faacdc"
+  },
+  {
+    "source": "真实实验-滴滴常规网约车/raw/滴滴平台成都2016八月一周的出租车数据/demand_2016.08.09_510100_.csv",
+    "destination": "results_thesis/真实实验-滴滴常规网约车/raw/滴滴平台成都2016八月一周的出租车数据/demand_2016.08.09_510100_.csv",
+    "sha256": "eca4f2c562cd53532aefa849572cbdf587809e5848d46cf3e42758838d49de8e"
+  },
+  {
+    "source": "真实实验-滴滴常规网约车/raw/滴滴平台成都2016八月一周的出租车数据/money_2016.08.10_510100_.csv",
+    "destination": "results_thesis/真实实验-滴滴常规网约车/raw/滴滴平台成都2016八月一周的出租车数据/money_2016.08.10_510100_.csv",
+    "sha256": "902cafa9d661e752fee18f2e696fd931ae3564b12d5fcde9ce3e185184e022ff"
+  },
+  {
+    "source": "真实实验-滴滴常规网约车/raw/滴滴平台成都2016八月一周的出租车数据/response_2016.08.11_510100_.csv",
+    "destination": "results_thesis/真实实验-滴滴常规网约车/raw/滴滴平台成都2016八月一周的出租车数据/response_2016.08.11_510100_.csv",
+    "sha256": "36cb2855a0c0706d716b7219706ecf9011944a7feb354b4d3e3dde44a15504d6"
+  },
+  {
+    "source": "真实实验-滴滴常规网约车/raw/滴滴平台成都2016八月一周的出租车数据/distribute_2016.08.11_510100_.csv",
+    "destination": "results_thesis/真实实验-滴滴常规网约车/raw/滴滴平台成都2016八月一周的出租车数据/distribute_2016.08.11_510100_.csv",
+    "sha256": "ecd872142cce7353e6a5791454f3af8e8827360d95d343ef1a64755350f030a7"
+  },
+  {
+    "source": "真实实验-滴滴常规网约车/raw/滴滴平台成都2016八月一周的出租车数据/response_2016.08.14_510100_.csv",
+    "destination": "results_thesis/真实实验-滴滴常规网约车/raw/滴滴平台成都2016八月一周的出租车数据/response_2016.08.14_510100_.csv",
+    "sha256": "c0fb8f7c7eca9209ffbfffb13eba671642b43037ca46ecc80ec14a089a4bcdb6"
+  },
+  {
+    "source": "真实实验-滴滴常规网约车/raw/滴滴平台成都2016八月一周的出租车数据/satisfy_2016.08.12_510100_.csv",
+    "destination": "results_thesis/真实实验-滴滴常规网约车/raw/滴滴平台成都2016八月一周的出租车数据/satisfy_2016.08.12_510100_.csv",
+    "sha256": "cd557910376f122aec4b46589cffd048238d5893bd7692523f87637a0a1d1a0f"
+  },
+  {
+    "source": "真实实验-滴滴常规网约车/raw/滴滴平台成都2016八月一周的出租车数据/distribute_2016.08.08_510100_.csv",
+    "destination": "results_thesis/真实实验-滴滴常规网约车/raw/滴滴平台成都2016八月一周的出租车数据/distribute_2016.08.08_510100_.csv",
+    "sha256": "fd447cdb28479405b93bb5793400d4089de19ffd84a4f9184d7aec434de4c89b"
+  },
+  {
+    "source": "真实实验-滴滴常规网约车/raw/滴滴平台成都2016八月一周的出租车数据/distribute_2016.08.14_510100_.csv",
+    "destination": "results_thesis/真实实验-滴滴常规网约车/raw/滴滴平台成都2016八月一周的出租车数据/distribute_2016.08.14_510100_.csv",
+    "sha256": "dda86f2a48dcbfdd2622c9988b937ebeb9fbdf598afbcfac9d4eda2167f12814"
+  },
+  {
+    "source": "真实实验-滴滴常规网约车/raw/滴滴平台成都2016八月一周的出租车数据/response_2016.08.08_510100_.csv",
+    "destination": "results_thesis/真实实验-滴滴常规网约车/raw/滴滴平台成都2016八月一周的出租车数据/response_2016.08.08_510100_.csv",
+    "sha256": "c3c588a26de5af006c78d710e6b267aa2d2d23d1e148cae84c5b849d30e4842a"
+  },
+  {
+    "source": "真实实验-滴滴常规网约车/raw/滴滴平台成都2016八月一周的出租车数据/demand_2016.08.10_510100_.csv",
+    "destination": "results_thesis/真实实验-滴滴常规网约车/raw/滴滴平台成都2016八月一周的出租车数据/demand_2016.08.10_510100_.csv",
+    "sha256": "255b258c2b735b5f1c1fada5930275cc5de7849e15f051d723455c5fe3d096c0"
+  },
+  {
+    "source": "真实实验-滴滴常规网约车/raw/滴滴平台成都2016八月一周的出租车数据/money_2016.08.09_510100_.csv",
+    "destination": "results_thesis/真实实验-滴滴常规网约车/raw/滴滴平台成都2016八月一周的出租车数据/money_2016.08.09_510100_.csv",
+    "sha256": "73d9a3e726a2275cb5d9564f30e3ca6285cbec8ebe05e8b208c34a4ba752de74"
+  },
+  {
+    "source": "真实实验-滴滴常规网约车/raw/滴滴平台成都2016八月一周的出租车数据/money_2016.08.12_510100_.csv",
+    "destination": "results_thesis/真实实验-滴滴常规网约车/raw/滴滴平台成都2016八月一周的出租车数据/money_2016.08.12_510100_.csv",
+    "sha256": "f121bdcdc18a50fe17e01ed45ed9f7259fafc951eff626b149b61c063abd8ab0"
+  },
+  {
+    "source": "真实实验-滴滴常规网约车/raw/滴滴平台成都2016八月一周的出租车数据/response_2016.08.13_510100_.csv",
+    "destination": "results_thesis/真实实验-滴滴常规网约车/raw/滴滴平台成都2016八月一周的出租车数据/response_2016.08.13_510100_.csv",
+    "sha256": "93036e7a26d6c3a573eb2d18d62a970da2cc5cd139b2a6d2dc371e0241b9b85a"
+  },
+  {
+    "source": "真实实验-滴滴常规网约车/raw/滴滴平台成都2016八月一周的出租车数据/distribute_2016.08.13_510100_.csv",
+    "destination": "results_thesis/真实实验-滴滴常规网约车/raw/滴滴平台成都2016八月一周的出租车数据/distribute_2016.08.13_510100_.csv",
+    "sha256": "d5c8115c57fe5cdf461d5bdd31f9f3b0fb30c9239a55e66b19e18fccb13b85ac"
+  },
+  {
+    "source": "真实实验-滴滴常规网约车/raw/滴滴平台成都2016八月一周的出租车数据/satisfy_2016.08.09_510100_.csv",
+    "destination": "results_thesis/真实实验-滴滴常规网约车/raw/滴滴平台成都2016八月一周的出租车数据/satisfy_2016.08.09_510100_.csv",
+    "sha256": "be8067b493d2132e86271460686772252564676346d57ccac412bc71bc43d6e0"
+  },
+  {
+    "source": "真实实验-滴滴常规网约车/raw/滴滴平台成都2016八月一周的出租车数据/satisfy_2016.08.10_510100_.csv",
+    "destination": "results_thesis/真实实验-滴滴常规网约车/raw/滴滴平台成都2016八月一周的出租车数据/satisfy_2016.08.10_510100_.csv",
+    "sha256": "aa3fd2e939b13d619e1dcb1088e869e4c0a196cd5dd8c44d398ac661945251e5"
+  },
+  {
+    "source": "真实实验-滴滴常规网约车/raw/滴滴平台成都2016八月一周的出租车数据/demand_2016.08.12_510100_.csv",
+    "destination": "results_thesis/真实实验-滴滴常规网约车/raw/滴滴平台成都2016八月一周的出租车数据/demand_2016.08.12_510100_.csv",
+    "sha256": "3e3e8ef5e4620ad012d5e39c58d7a49a98626ada9aa1e5b426d10533c79697c5"
+  },
+  {
+    "source": "真实实验-滴滴常规网约车/raw/滴滴平台成都2016八月一周的出租车数据/money_2016.08.14_510100_.csv",
+    "destination": "results_thesis/真实实验-滴滴常规网约车/raw/滴滴平台成都2016八月一周的出租车数据/money_2016.08.14_510100_.csv",
+    "sha256": "036c58521e8f0456d7113f5dc2bb4f401cecf681a8e8f42bc0ec42f5905ac0a8"
+  },
+  {
+    "source": "真实实验-滴滴常规网约车/raw/滴滴平台成都2016八月一周的出租车数据/demand_2016.08.11_510100_.csv",
+    "destination": "results_thesis/真实实验-滴滴常规网约车/raw/滴滴平台成都2016八月一周的出租车数据/demand_2016.08.11_510100_.csv",
+    "sha256": "fe501342f70194a411a5d803a26818fa227014c3a7de7f65bd5146a9f218ef8c"
+  },
+  {
+    "source": "真实实验-滴滴常规网约车/raw/滴滴平台成都2016八月一周的出租车数据/money_2016.08.08_510100_.csv",
+    "destination": "results_thesis/真实实验-滴滴常规网约车/raw/滴滴平台成都2016八月一周的出租车数据/money_2016.08.08_510100_.csv",
+    "sha256": "d26931ce6301e87f127531ad593227c7deea4e00cbbdd01c34d9b587be825400"
+  },
+  {
+    "source": "真实实验-滴滴常规网约车/raw/滴滴平台成都2016八月一周的出租车数据/response_2016.08.09_510100_.csv",
+    "destination": "results_thesis/真实实验-滴滴常规网约车/raw/滴滴平台成都2016八月一周的出租车数据/response_2016.08.09_510100_.csv",
+    "sha256": "afdc079a5dd43b548ff19c8fb2700c9b99b64b1f11caca83adf001f084124ed1"
+  },
+  {
+    "source": "真实实验-滴滴常规网约车/raw/滴滴平台成都2016八月一周的出租车数据/satisfy_2016.08.13_510100_.csv",
+    "destination": "results_thesis/真实实验-滴滴常规网约车/raw/滴滴平台成都2016八月一周的出租车数据/satisfy_2016.08.13_510100_.csv",
+    "sha256": "de864a1a333226c310c03ec985d19a4e1f0182672eccfce5d2da28608a118d52"
+  },
+  {
+    "source": "真实实验-滴滴常规网约车/raw/滴滴平台成都2016八月一周的出租车数据/distribute_2016.08.09_510100_.csv",
+    "destination": "results_thesis/真实实验-滴滴常规网约车/raw/滴滴平台成都2016八月一周的出租车数据/distribute_2016.08.09_510100_.csv",
+    "sha256": "2bdc50f24a54f5070db17442ae92ff4f47d90656a044cdef5657ad0cc5202dd1"
+  },
+  {
+    "source": "真实实验-滴滴常规网约车/raw/滴滴平台成都2016八月一周的出租车数据/distribute_2016.08.10_510100_.csv",
+    "destination": "results_thesis/真实实验-滴滴常规网约车/raw/滴滴平台成都2016八月一周的出租车数据/distribute_2016.08.10_510100_.csv",
+    "sha256": "a615ca13f17cc84cbc43386c759355f95c4f0671a5c0bbf5131ee9c4d4dd42b8"
+  },
+  {
+    "source": "真实实验-滴滴常规网约车/raw/滴滴平台成都2016八月一周的出租车数据/response_2016.08.10_510100_.csv",
+    "destination": "results_thesis/真实实验-滴滴常规网约车/raw/滴滴平台成都2016八月一周的出租车数据/response_2016.08.10_510100_.csv",
+    "sha256": "a32594bcfd55e258578db667cf06dbfd7c94c58ab478c87e25c03f9590c4615d"
+  },
+  {
+    "source": "真实实验-滴滴常规网约车/raw/滴滴平台成都2016八月一周的出租车数据/demand_2016.08.08_510100_.csv",
+    "destination": "results_thesis/真实实验-滴滴常规网约车/raw/滴滴平台成都2016八月一周的出租车数据/demand_2016.08.08_510100_.csv",
+    "sha256": "14b151443e8cfc7dd4547b023be86fef8925f86380a11a72627fd4e2e0255a6d"
+  },
+  {
+    "source": "真实实验-滴滴常规网约车/raw/滴滴平台成都2016八月一周的出租车数据/money_2016.08.11_510100_.csv",
+    "destination": "results_thesis/真实实验-滴滴常规网约车/raw/滴滴平台成都2016八月一周的出租车数据/money_2016.08.11_510100_.csv",
+    "sha256": "82c3cbc6827208daa9343455fcad35116b1f230a5abffc451ed71af1defa6bdc"
+  },
+  {
+    "source": "真实实验-滴滴常规网约车/raw/滴滴平台成都2016八月一周的出租车数据/demand_2016.08.14_510100_.csv",
+    "destination": "results_thesis/真实实验-滴滴常规网约车/raw/滴滴平台成都2016八月一周的出租车数据/demand_2016.08.14_510100_.csv",
+    "sha256": "af229727d7e3627aa37e5167f4a0e8acce7975936b9e0eae738d26131bb201b7"
+  },
+  {
+    "source": "常规网约车-极端场景图/docs/latex_snippet.tex",
+    "destination": "results_thesis/常规网约车-极端场景图/docs/latex_snippet.tex",
+    "sha256": "bba6936df7d92e9da5844f6d14919a2a1e47fa542e9ddadbc2af19ce815562ed"
+  },
+  {
+    "source": "常规网约车-极端场景图/docs/README.txt",
+    "destination": "results_thesis/常规网约车-极端场景图/docs/README.txt",
+    "sha256": "b01749ad1c62fd83bf3d1ee3420d8d2e464ae4e7e821a93a4fbc2ef7969640e4"
+  },
+  {
+    "source": "常规网约车-极端场景图/figures/peak.png",
+    "destination": "figures/常规网约车-极端场景图/figures/peak.png",
+    "sha256": "b37aaa10a25bc0b995457f790ab862efad39dc4e9cffedf64444243590bb1598"
+  },
+  {
+    "source": "常规网约车-极端场景图/figures/non-peak.png",
+    "destination": "figures/常规网约车-极端场景图/figures/non-peak.png",
+    "sha256": "8ea3dd373068fcc1bf76152ddc6fa140ca3a4bde519d1a50314b54c875247cd9"
+  },
+  {
+    "source": "常规网约车-极端场景图/data/rl_selection_proportions.csv",
+    "destination": "results_thesis/常规网约车-极端场景图/data/rl_selection_proportions.csv",
+    "sha256": "11cf3493e2e176108c800a0c4a432d7f0ba4aae6eb1f1f254354f80f10ba2aad"
+  },
+  {
+    "source": "真实实验数据集-滴滴纽约/纽约数据集/yellow_tripdata_2026-04.parquet",
+    "destination": "results_thesis/真实实验数据集-滴滴纽约/纽约数据集/yellow_tripdata_2026-04.parquet",
+    "sha256": "aeadf225e7499054c549c4e2dc1871407ae3bbaa30b931ba5ad520a1b48adf7b"
+  },
+  {
+    "source": "真实实验数据集-滴滴纽约/滴滴数据集/LICENSE",
+    "destination": "results_thesis/真实实验数据集-滴滴纽约/滴滴数据集/LICENSE",
+    "sha256": "a406579cd136771c705c521db86ca7d60a6f3de7c9b5460e6193a2df27861bde"
+  },
+  {
+    "source": "真实实验数据集-滴滴纽约/滴滴数据集/README.md",
+    "destination": "results_thesis/真实实验数据集-滴滴纽约/滴滴数据集/README.md",
+    "sha256": "2e3caddf76a64e728625cf03f5ca967d726e3a2a085b9732624989bfa9e7095b"
+  },
+  {
+    "source": "真实实验数据集-滴滴纽约/滴滴数据集/滴滴平台成都2016八月一周的出租车数据.7z",
+    "destination": "results_thesis/真实实验数据集-滴滴纽约/滴滴数据集/滴滴平台成都2016八月一周的出租车数据.7z",
+    "sha256": "2bace7ecaccd2de41b853179b8f27a01fb6aca9d2e62e722767c193f7acbeb04"
+  },
+  {
+    "source": "真实实验数据集-滴滴纽约/滴滴数据集/滴滴平台成都2016八月一周的出租车数据/demand_2016.08.13_510100_.csv",
+    "destination": "results_thesis/真实实验数据集-滴滴纽约/滴滴数据集/滴滴平台成都2016八月一周的出租车数据/demand_2016.08.13_510100_.csv",
+    "sha256": "e28cb01f7c2ee3203ecb1fa5331839dbfeb841e6b4036ee4c3f2cfaee08dca71"
+  },
+  {
+    "source": "真实实验数据集-滴滴纽约/滴滴数据集/滴滴平台成都2016八月一周的出租车数据/satisfy_2016.08.11_510100_.csv",
+    "destination": "results_thesis/真实实验数据集-滴滴纽约/滴滴数据集/滴滴平台成都2016八月一周的出租车数据/satisfy_2016.08.11_510100_.csv",
+    "sha256": "89e796b4018872dfbcc7f01ba8cc77fddbaf2ef0f87b3af4048b4a35fc1ed084"
+  },
+  {
+    "source": "真实实验数据集-滴滴纽约/滴滴数据集/滴滴平台成都2016八月一周的出租车数据/distribute_2016.08.12_510100_.csv",
+    "destination": "results_thesis/真实实验数据集-滴滴纽约/滴滴数据集/滴滴平台成都2016八月一周的出租车数据/distribute_2016.08.12_510100_.csv",
+    "sha256": "2820f67831e9b5aaead16173dac3c50f07f637158596b070cc3fa442aea9c053"
+  },
+  {
+    "source": "真实实验数据集-滴滴纽约/滴滴数据集/滴滴平台成都2016八月一周的出租车数据/satisfy_2016.08.08_510100_.csv",
+    "destination": "results_thesis/真实实验数据集-滴滴纽约/滴滴数据集/滴滴平台成都2016八月一周的出租车数据/satisfy_2016.08.08_510100_.csv",
+    "sha256": "33ee7190ef03a5d8c9f8106f69561b68fdd8ee621ae8b6a203552477e773dd27"
+  },
+  {
+    "source": "真实实验数据集-滴滴纽约/滴滴数据集/滴滴平台成都2016八月一周的出租车数据/satisfy_2016.08.14_510100_.csv",
+    "destination": "results_thesis/真实实验数据集-滴滴纽约/滴滴数据集/滴滴平台成都2016八月一周的出租车数据/satisfy_2016.08.14_510100_.csv",
+    "sha256": "65992baed6eb2db905de9362ac930cd1bee69cf4d0e2b73e3d21d0a171155324"
+  },
+  {
+    "source": "真实实验数据集-滴滴纽约/滴滴数据集/滴滴平台成都2016八月一周的出租车数据/response_2016.08.12_510100_.csv",
+    "destination": "results_thesis/真实实验数据集-滴滴纽约/滴滴数据集/滴滴平台成都2016八月一周的出租车数据/response_2016.08.12_510100_.csv",
+    "sha256": "5ab7fe8a95ec34352e04b5b234076fd726f8b5171273d2e6d60156f48760013a"
+  },
+  {
+    "source": "真实实验数据集-滴滴纽约/滴滴数据集/滴滴平台成都2016八月一周的出租车数据/money_2016.08.13_510100_.csv",
+    "destination": "results_thesis/真实实验数据集-滴滴纽约/滴滴数据集/滴滴平台成都2016八月一周的出租车数据/money_2016.08.13_510100_.csv",
+    "sha256": "a124d0d44e87e4f22317963926c1168e2089453656820c87945ac1fcb7faacdc"
+  },
+  {
+    "source": "真实实验数据集-滴滴纽约/滴滴数据集/滴滴平台成都2016八月一周的出租车数据/demand_2016.08.09_510100_.csv",
+    "destination": "results_thesis/真实实验数据集-滴滴纽约/滴滴数据集/滴滴平台成都2016八月一周的出租车数据/demand_2016.08.09_510100_.csv",
+    "sha256": "eca4f2c562cd53532aefa849572cbdf587809e5848d46cf3e42758838d49de8e"
+  },
+  {
+    "source": "真实实验数据集-滴滴纽约/滴滴数据集/滴滴平台成都2016八月一周的出租车数据/money_2016.08.10_510100_.csv",
+    "destination": "results_thesis/真实实验数据集-滴滴纽约/滴滴数据集/滴滴平台成都2016八月一周的出租车数据/money_2016.08.10_510100_.csv",
+    "sha256": "902cafa9d661e752fee18f2e696fd931ae3564b12d5fcde9ce3e185184e022ff"
+  },
+  {
+    "source": "真实实验数据集-滴滴纽约/滴滴数据集/滴滴平台成都2016八月一周的出租车数据/response_2016.08.11_510100_.csv",
+    "destination": "results_thesis/真实实验数据集-滴滴纽约/滴滴数据集/滴滴平台成都2016八月一周的出租车数据/response_2016.08.11_510100_.csv",
+    "sha256": "36cb2855a0c0706d716b7219706ecf9011944a7feb354b4d3e3dde44a15504d6"
+  },
+  {
+    "source": "真实实验数据集-滴滴纽约/滴滴数据集/滴滴平台成都2016八月一周的出租车数据/distribute_2016.08.11_510100_.csv",
+    "destination": "results_thesis/真实实验数据集-滴滴纽约/滴滴数据集/滴滴平台成都2016八月一周的出租车数据/distribute_2016.08.11_510100_.csv",
+    "sha256": "ecd872142cce7353e6a5791454f3af8e8827360d95d343ef1a64755350f030a7"
+  },
+  {
+    "source": "真实实验数据集-滴滴纽约/滴滴数据集/滴滴平台成都2016八月一周的出租车数据/response_2016.08.14_510100_.csv",
+    "destination": "results_thesis/真实实验数据集-滴滴纽约/滴滴数据集/滴滴平台成都2016八月一周的出租车数据/response_2016.08.14_510100_.csv",
+    "sha256": "c0fb8f7c7eca9209ffbfffb13eba671642b43037ca46ecc80ec14a089a4bcdb6"
+  },
+  {
+    "source": "真实实验数据集-滴滴纽约/滴滴数据集/滴滴平台成都2016八月一周的出租车数据/satisfy_2016.08.12_510100_.csv",
+    "destination": "results_thesis/真实实验数据集-滴滴纽约/滴滴数据集/滴滴平台成都2016八月一周的出租车数据/satisfy_2016.08.12_510100_.csv",
+    "sha256": "cd557910376f122aec4b46589cffd048238d5893bd7692523f87637a0a1d1a0f"
+  },
+  {
+    "source": "真实实验数据集-滴滴纽约/滴滴数据集/滴滴平台成都2016八月一周的出租车数据/distribute_2016.08.08_510100_.csv",
+    "destination": "results_thesis/真实实验数据集-滴滴纽约/滴滴数据集/滴滴平台成都2016八月一周的出租车数据/distribute_2016.08.08_510100_.csv",
+    "sha256": "fd447cdb28479405b93bb5793400d4089de19ffd84a4f9184d7aec434de4c89b"
+  },
+  {
+    "source": "真实实验数据集-滴滴纽约/滴滴数据集/滴滴平台成都2016八月一周的出租车数据/distribute_2016.08.14_510100_.csv",
+    "destination": "results_thesis/真实实验数据集-滴滴纽约/滴滴数据集/滴滴平台成都2016八月一周的出租车数据/distribute_2016.08.14_510100_.csv",
+    "sha256": "dda86f2a48dcbfdd2622c9988b937ebeb9fbdf598afbcfac9d4eda2167f12814"
+  },
+  {
+    "source": "真实实验数据集-滴滴纽约/滴滴数据集/滴滴平台成都2016八月一周的出租车数据/response_2016.08.08_510100_.csv",
+    "destination": "results_thesis/真实实验数据集-滴滴纽约/滴滴数据集/滴滴平台成都2016八月一周的出租车数据/response_2016.08.08_510100_.csv",
+    "sha256": "c3c588a26de5af006c78d710e6b267aa2d2d23d1e148cae84c5b849d30e4842a"
+  },
+  {
+    "source": "真实实验数据集-滴滴纽约/滴滴数据集/滴滴平台成都2016八月一周的出租车数据/demand_2016.08.10_510100_.csv",
+    "destination": "results_thesis/真实实验数据集-滴滴纽约/滴滴数据集/滴滴平台成都2016八月一周的出租车数据/demand_2016.08.10_510100_.csv",
+    "sha256": "255b258c2b735b5f1c1fada5930275cc5de7849e15f051d723455c5fe3d096c0"
+  },
+  {
+    "source": "真实实验数据集-滴滴纽约/滴滴数据集/滴滴平台成都2016八月一周的出租车数据/money_2016.08.09_510100_.csv",
+    "destination": "results_thesis/真实实验数据集-滴滴纽约/滴滴数据集/滴滴平台成都2016八月一周的出租车数据/money_2016.08.09_510100_.csv",
+    "sha256": "73d9a3e726a2275cb5d9564f30e3ca6285cbec8ebe05e8b208c34a4ba752de74"
+  },
+  {
+    "source": "真实实验数据集-滴滴纽约/滴滴数据集/滴滴平台成都2016八月一周的出租车数据/money_2016.08.12_510100_.csv",
+    "destination": "results_thesis/真实实验数据集-滴滴纽约/滴滴数据集/滴滴平台成都2016八月一周的出租车数据/money_2016.08.12_510100_.csv",
+    "sha256": "f121bdcdc18a50fe17e01ed45ed9f7259fafc951eff626b149b61c063abd8ab0"
+  },
+  {
+    "source": "真实实验数据集-滴滴纽约/滴滴数据集/滴滴平台成都2016八月一周的出租车数据/response_2016.08.13_510100_.csv",
+    "destination": "results_thesis/真实实验数据集-滴滴纽约/滴滴数据集/滴滴平台成都2016八月一周的出租车数据/response_2016.08.13_510100_.csv",
+    "sha256": "93036e7a26d6c3a573eb2d18d62a970da2cc5cd139b2a6d2dc371e0241b9b85a"
+  },
+  {
+    "source": "真实实验数据集-滴滴纽约/滴滴数据集/滴滴平台成都2016八月一周的出租车数据/distribute_2016.08.13_510100_.csv",
+    "destination": "results_thesis/真实实验数据集-滴滴纽约/滴滴数据集/滴滴平台成都2016八月一周的出租车数据/distribute_2016.08.13_510100_.csv",
+    "sha256": "d5c8115c57fe5cdf461d5bdd31f9f3b0fb30c9239a55e66b19e18fccb13b85ac"
+  },
+  {
+    "source": "真实实验数据集-滴滴纽约/滴滴数据集/滴滴平台成都2016八月一周的出租车数据/satisfy_2016.08.09_510100_.csv",
+    "destination": "results_thesis/真实实验数据集-滴滴纽约/滴滴数据集/滴滴平台成都2016八月一周的出租车数据/satisfy_2016.08.09_510100_.csv",
+    "sha256": "be8067b493d2132e86271460686772252564676346d57ccac412bc71bc43d6e0"
+  },
+  {
+    "source": "真实实验数据集-滴滴纽约/滴滴数据集/滴滴平台成都2016八月一周的出租车数据/satisfy_2016.08.10_510100_.csv",
+    "destination": "results_thesis/真实实验数据集-滴滴纽约/滴滴数据集/滴滴平台成都2016八月一周的出租车数据/satisfy_2016.08.10_510100_.csv",
+    "sha256": "aa3fd2e939b13d619e1dcb1088e869e4c0a196cd5dd8c44d398ac661945251e5"
+  },
+  {
+    "source": "真实实验数据集-滴滴纽约/滴滴数据集/滴滴平台成都2016八月一周的出租车数据/demand_2016.08.12_510100_.csv",
+    "destination": "results_thesis/真实实验数据集-滴滴纽约/滴滴数据集/滴滴平台成都2016八月一周的出租车数据/demand_2016.08.12_510100_.csv",
+    "sha256": "3e3e8ef5e4620ad012d5e39c58d7a49a98626ada9aa1e5b426d10533c79697c5"
+  },
+  {
+    "source": "真实实验数据集-滴滴纽约/滴滴数据集/滴滴平台成都2016八月一周的出租车数据/money_2016.08.14_510100_.csv",
+    "destination": "results_thesis/真实实验数据集-滴滴纽约/滴滴数据集/滴滴平台成都2016八月一周的出租车数据/money_2016.08.14_510100_.csv",
+    "sha256": "036c58521e8f0456d7113f5dc2bb4f401cecf681a8e8f42bc0ec42f5905ac0a8"
+  },
+  {
+    "source": "真实实验数据集-滴滴纽约/滴滴数据集/滴滴平台成都2016八月一周的出租车数据/demand_2016.08.11_510100_.csv",
+    "destination": "results_thesis/真实实验数据集-滴滴纽约/滴滴数据集/滴滴平台成都2016八月一周的出租车数据/demand_2016.08.11_510100_.csv",
+    "sha256": "fe501342f70194a411a5d803a26818fa227014c3a7de7f65bd5146a9f218ef8c"
+  },
+  {
+    "source": "真实实验数据集-滴滴纽约/滴滴数据集/滴滴平台成都2016八月一周的出租车数据/money_2016.08.08_510100_.csv",
+    "destination": "results_thesis/真实实验数据集-滴滴纽约/滴滴数据集/滴滴平台成都2016八月一周的出租车数据/money_2016.08.08_510100_.csv",
+    "sha256": "d26931ce6301e87f127531ad593227c7deea4e00cbbdd01c34d9b587be825400"
+  },
+  {
+    "source": "真实实验数据集-滴滴纽约/滴滴数据集/滴滴平台成都2016八月一周的出租车数据/response_2016.08.09_510100_.csv",
+    "destination": "results_thesis/真实实验数据集-滴滴纽约/滴滴数据集/滴滴平台成都2016八月一周的出租车数据/response_2016.08.09_510100_.csv",
+    "sha256": "afdc079a5dd43b548ff19c8fb2700c9b99b64b1f11caca83adf001f084124ed1"
+  },
+  {
+    "source": "真实实验数据集-滴滴纽约/滴滴数据集/滴滴平台成都2016八月一周的出租车数据/satisfy_2016.08.13_510100_.csv",
+    "destination": "results_thesis/真实实验数据集-滴滴纽约/滴滴数据集/滴滴平台成都2016八月一周的出租车数据/satisfy_2016.08.13_510100_.csv",
+    "sha256": "de864a1a333226c310c03ec985d19a4e1f0182672eccfce5d2da28608a118d52"
+  },
+  {
+    "source": "真实实验数据集-滴滴纽约/滴滴数据集/滴滴平台成都2016八月一周的出租车数据/distribute_2016.08.09_510100_.csv",
+    "destination": "results_thesis/真实实验数据集-滴滴纽约/滴滴数据集/滴滴平台成都2016八月一周的出租车数据/distribute_2016.08.09_510100_.csv",
+    "sha256": "2bdc50f24a54f5070db17442ae92ff4f47d90656a044cdef5657ad0cc5202dd1"
+  },
+  {
+    "source": "真实实验数据集-滴滴纽约/滴滴数据集/滴滴平台成都2016八月一周的出租车数据/distribute_2016.08.10_510100_.csv",
+    "destination": "results_thesis/真实实验数据集-滴滴纽约/滴滴数据集/滴滴平台成都2016八月一周的出租车数据/distribute_2016.08.10_510100_.csv",
+    "sha256": "a615ca13f17cc84cbc43386c759355f95c4f0671a5c0bbf5131ee9c4d4dd42b8"
+  },
+  {
+    "source": "真实实验数据集-滴滴纽约/滴滴数据集/滴滴平台成都2016八月一周的出租车数据/response_2016.08.10_510100_.csv",
+    "destination": "results_thesis/真实实验数据集-滴滴纽约/滴滴数据集/滴滴平台成都2016八月一周的出租车数据/response_2016.08.10_510100_.csv",
+    "sha256": "a32594bcfd55e258578db667cf06dbfd7c94c58ab478c87e25c03f9590c4615d"
+  },
+  {
+    "source": "真实实验数据集-滴滴纽约/滴滴数据集/滴滴平台成都2016八月一周的出租车数据/demand_2016.08.08_510100_.csv",
+    "destination": "results_thesis/真实实验数据集-滴滴纽约/滴滴数据集/滴滴平台成都2016八月一周的出租车数据/demand_2016.08.08_510100_.csv",
+    "sha256": "14b151443e8cfc7dd4547b023be86fef8925f86380a11a72627fd4e2e0255a6d"
+  },
+  {
+    "source": "真实实验数据集-滴滴纽约/滴滴数据集/滴滴平台成都2016八月一周的出租车数据/money_2016.08.11_510100_.csv",
+    "destination": "results_thesis/真实实验数据集-滴滴纽约/滴滴数据集/滴滴平台成都2016八月一周的出租车数据/money_2016.08.11_510100_.csv",
+    "sha256": "82c3cbc6827208daa9343455fcad35116b1f230a5abffc451ed71af1defa6bdc"
+  },
+  {
+    "source": "真实实验数据集-滴滴纽约/滴滴数据集/滴滴平台成都2016八月一周的出租车数据/demand_2016.08.14_510100_.csv",
+    "destination": "results_thesis/真实实验数据集-滴滴纽约/滴滴数据集/滴滴平台成都2016八月一周的出租车数据/demand_2016.08.14_510100_.csv",
+    "sha256": "af229727d7e3627aa37e5167f4a0e8acce7975936b9e0eae738d26131bb201b7"
+  },
+  {
+    "source": "常规网约车-耐心已知实验/latex/patience_known_tables.tex",
+    "destination": "results_thesis/常规网约车-耐心已知实验/latex/patience_known_tables.tex",
+    "sha256": "aa5fec0c27060feaabde8b2b616f3b7fac39cda552e0b8be2d54647d25667681"
+  },
+  {
+    "source": "常规网约车-耐心已知实验/code/requirements.txt",
+    "destination": "results_thesis/常规网约车-耐心已知实验/code/requirements.txt",
+    "sha256": "6c7796c75d62bed74a0cf7e6da0b4fd1b8ee0cf10609d986025bb24a303d1877"
+  },
+  {
+    "source": "常规网约车-耐心已知实验/docs/README.md",
+    "destination": "results_thesis/常规网约车-耐心已知实验/docs/README.md",
+    "sha256": "82e30f4dc040290a64269c9475db549656422368253305893abaa570e2e1a12d"
+  },
+  {
+    "source": "常规网约车-耐心已知实验/configs/patience_known_config.json",
+    "destination": "results_thesis/常规网约车-耐心已知实验/configs/patience_known_config.json",
+    "sha256": "dfd4411a777698c3b9ceeb31fdcdfe2aebe2c4b28b8c65a5eb9a3521f735ec9a"
+  },
+  {
+    "source": "常规网约车-耐心已知实验/data/patience_known_performance.csv",
+    "destination": "results_thesis/常规网约车-耐心已知实验/data/patience_known_performance.csv",
+    "sha256": "1afcfe860bd15017831a618874b3dad70bcbe11156651d73adde0cb7db8ca6b8"
+  },
+  {
+    "source": "常规网约车-耐心已知实验/data/rl_patience_known_vs_unknown.csv",
+    "destination": "results_thesis/常规网约车-耐心已知实验/data/rl_patience_known_vs_unknown.csv",
+    "sha256": "1b717338812e3256a20e8c4db36b0e7fbbcc0cd73b74a96ac34711858b51a170"
+  },
+  {
+    "source": "常规网约车-耐心已知实验/data/patience_known_runtime.csv",
+    "destination": "results_thesis/常规网约车-耐心已知实验/data/patience_known_runtime.csv",
+    "sha256": "7a76adb1600ea426486150b3e50b74077309abf63a1d208f6df8d54957faede5"
+  },
+  {
+    "source": "常规网约车-耐心已知实验/data/patience_known_combined_results.csv",
+    "destination": "results_thesis/常规网约车-耐心已知实验/data/patience_known_combined_results.csv",
+    "sha256": "a11bcc1bddcd3821b8cdec693d3f27cb02aa7e7e44a394d7300c173bd907faf4"
+  },
+  {
+    "source": "常规网约车-基础图/docs/settings.json",
+    "destination": "results_thesis/常规网约车-基础图/docs/settings.json",
+    "sha256": "22bbd5318a6257a287897a4c92dc34de58ce70cbaa35c7fb1f6cbd5fc973750a"
+  },
+  {
+    "source": "常规网约车-基础图/docs/README.txt",
+    "destination": "results_thesis/常规网约车-基础图/docs/README.txt",
+    "sha256": "a7ddd06d5cae498220fde9c4d9c25ab7ccc9992fef639b2271917de9b72d7ff2"
+  },
+  {
+    "source": "常规网约车-基础图/figures/convergence_rate_5.png",
+    "destination": "figures/常规网约车-基础图/figures/convergence_rate_5.png",
+    "sha256": "37bd611a96a5be1d6b56da24e9c17fc154fa9ae133333f841a3a227eb79e13a8"
+  },
+  {
+    "source": "常规网约车-基础图/figures/convergence_rate_10.png",
+    "destination": "figures/常规网约车-基础图/figures/convergence_rate_10.png",
+    "sha256": "bb6da9d02b19c9d216db2b6f396f67f1f84941d19534ce68c03e2fb7535b09dd"
+  },
+  {
+    "source": "常规网约车-基础图/figures/convergence_rate_3.png",
+    "destination": "figures/常规网约车-基础图/figures/convergence_rate_3.png",
+    "sha256": "0575ce438f1fb5aa9d2ddf0abc9efbf0a337f3863423daa143f9622da542202d"
+  },
+  {
+    "source": "常规网约车-基础图/figures/action_probabilities_rate_3.png",
+    "destination": "figures/常规网约车-基础图/figures/action_probabilities_rate_3.png",
+    "sha256": "b988c47e941638632ce0f02e688e25622c024955d84c488b3dccb5dfa3a38bac"
+  },
+  {
+    "source": "常规网约车-基础图/figures/action_probabilities_rate_5.png",
+    "destination": "figures/常规网约车-基础图/figures/action_probabilities_rate_5.png",
+    "sha256": "d80d32223fedb95f608ea2ef28521012fff938d1c5c70e4c4433485f8b188c52"
+  },
+  {
+    "source": "常规网约车-基础图/figures/action_probabilities_rate_10.png",
+    "destination": "figures/常规网约车-基础图/figures/action_probabilities_rate_10.png",
+    "sha256": "7aac826cf3f13b040f7b1af8f251488b9e736113bf63253e7bd0bb5a7f412b04"
+  },
+  {
+    "source": "常规网约车-基础图/data/figure_index.csv",
+    "destination": "results_thesis/常规网约车-基础图/data/figure_index.csv",
+    "sha256": "65fac2965cdcfbd1e18cfce5a0a4bbb8bcc72204b11ae4312d7fee1fca972269"
+  },
+  {
+    "source": "拼车各场景-实验和图/docs/README.md",
+    "destination": "results_thesis/拼车各场景-实验和图/docs/README.md",
+    "sha256": "beab75d3793357081316392668330751e6d6bc15abc99c86e2fea02be5e90e88"
+  },
+  {
+    "source": "拼车各场景-实验和图/configs/config.json",
+    "destination": "results_thesis/拼车各场景-实验和图/configs/config.json",
+    "sha256": "bda114c97e918e8e06709e15ae9060db78799bc8b00f019eab5c0a38954c93f2"
+  },
+  {
+    "source": "拼车各场景-实验和图/results/06_summary/rl_improvement_over_best_baseline.csv",
+    "destination": "results_thesis/拼车各场景-实验和图/results/06_summary/rl_improvement_over_best_baseline.csv",
+    "sha256": "357a521376480716a0c033d6ca1064f254d58e8c38edf9d92bbd1d7c57f3d123"
+  },
+  {
+    "source": "拼车各场景-实验和图/results/06_summary/oracle_gap_results.csv",
+    "destination": "results_thesis/拼车各场景-实验和图/results/06_summary/oracle_gap_results.csv",
+    "sha256": "81e81cc6b7bf238a201e1d5e94ccbca99c29608c0f55cbdd7c6fcf4627f7831f"
+  },
+  {
+    "source": "拼车各场景-实验和图/results/06_summary/main_five_scenarios_results.csv",
+    "destination": "results_thesis/拼车各场景-实验和图/results/06_summary/main_five_scenarios_results.csv",
+    "sha256": "4c84b93369d2cd6938545e1d9aaa3fc44b284e69e50169842a057a70094fb3ca"
+  },
+  {
+    "source": "拼车各场景-实验和图/results/06_summary/action_distribution_results.csv",
+    "destination": "results_thesis/拼车各场景-实验和图/results/06_summary/action_distribution_results.csv",
+    "sha256": "6a987cad09a75f3aa887e7ea4eaef54b01caf4e031ae62a9c417d6029e8df249"
+  },
+  {
+    "source": "拼车各场景-实验和图/results/02_imbalanced/peak_PoolGreedy_windows.csv",
+    "destination": "results_thesis/拼车各场景-实验和图/results/02_imbalanced/peak_PoolGreedy_windows.csv",
+    "sha256": "68b3cf03a4009e652d15a1669c3372772137ccf6f4e05805479c0804cd663bbc"
+  },
+  {
+    "source": "拼车各场景-实验和图/results/02_imbalanced/offpeak_training_rewards.csv",
+    "destination": "results_thesis/拼车各场景-实验和图/results/02_imbalanced/offpeak_training_rewards.csv",
+    "sha256": "301f7bff20892e503c7f8157e2985f4a7dc7d485cc79a62bc6778900ea1f3f64"
+  },
+  {
+    "source": "拼车各场景-实验和图/results/02_imbalanced/offpeak_PoolKM_windows.csv",
+    "destination": "results_thesis/拼车各场景-实验和图/results/02_imbalanced/offpeak_PoolKM_windows.csv",
+    "sha256": "67415abb374373404bc9cf3d3a591a9fcb59a4b5a3e389a61234f8010ed88d57"
+  },
+  {
+    "source": "拼车各场景-实验和图/results/02_imbalanced/peak_PoolGS_windows.csv",
+    "destination": "results_thesis/拼车各场景-实验和图/results/02_imbalanced/peak_PoolGS_windows.csv",
+    "sha256": "174b9764aeb20977c5f25c9a0fe0d50515f0b94b5962a200d30b7dc1b03e2b2a"
+  },
+  {
+    "source": "拼车各场景-实验和图/results/02_imbalanced/peak_training_rewards.csv",
+    "destination": "results_thesis/拼车各场景-实验和图/results/02_imbalanced/peak_training_rewards.csv",
+    "sha256": "92f3af3d41957b61a9864a163a0d345c654815a713244a840c7da6ac25200911"
+  },
+  {
+    "source": "拼车各场景-实验和图/results/02_imbalanced/peak_PoolKM_windows.csv",
+    "destination": "results_thesis/拼车各场景-实验和图/results/02_imbalanced/peak_PoolKM_windows.csv",
+    "sha256": "b67af865167e97ce5157de715ff537f0317211c94dfd3c3083920d2f5700fa92"
+  },
+  {
+    "source": "拼车各场景-实验和图/results/02_imbalanced/peak_action_probabilities.csv",
+    "destination": "results_thesis/拼车各场景-实验和图/results/02_imbalanced/peak_action_probabilities.csv",
+    "sha256": "a0409224c44a8de9a778289e1a23a71378e1de142b291ecfdbc8ebc8fa8ca027"
+  },
+  {
+    "source": "拼车各场景-实验和图/results/02_imbalanced/offpeak_action_probabilities.csv",
+    "destination": "results_thesis/拼车各场景-实验和图/results/02_imbalanced/offpeak_action_probabilities.csv",
+    "sha256": "575fb41454d6784a94355ff13e10bffc00ee63afc705eb81be089bee03e36c7f"
+  },
+  {
+    "source": "拼车各场景-实验和图/results/02_imbalanced/offpeak_PoolGreedy_windows.csv",
+    "destination": "results_thesis/拼车各场景-实验和图/results/02_imbalanced/offpeak_PoolGreedy_windows.csv",
+    "sha256": "5938353188e9e895d505af032a6050b06d1783e8e1aaef36145716e80c45c05c"
+  },
+  {
+    "source": "拼车各场景-实验和图/results/02_imbalanced/offpeak_RL_warmstart_windows.csv",
+    "destination": "results_thesis/拼车各场景-实验和图/results/02_imbalanced/offpeak_RL_warmstart_windows.csv",
+    "sha256": "2ac37ae9875ff69567be10547e86ef94c97709905122d43359f112dfbd71e3e0"
+  },
+  {
+    "source": "拼车各场景-实验和图/results/02_imbalanced/peak_RL_warmstart_windows.csv",
+    "destination": "results_thesis/拼车各场景-实验和图/results/02_imbalanced/peak_RL_warmstart_windows.csv",
+    "sha256": "035ba3b0d587ddaebfb5b4190da31c26dc4b00d1775678970242f4594e77b730"
+  },
+  {
+    "source": "拼车各场景-实验和图/results/02_imbalanced/offpeak_PoolGS_windows.csv",
+    "destination": "results_thesis/拼车各场景-实验和图/results/02_imbalanced/offpeak_PoolGS_windows.csv",
+    "sha256": "45147673199a699d3b4a758d9285ae79307bfb88957f467473db58eb70527d3b"
+  },
+  {
+    "source": "拼车各场景-实验和图/results/03_patience/patience_3_known_training_rewards.csv",
+    "destination": "results_thesis/拼车各场景-实验和图/results/03_patience/patience_3_known_training_rewards.csv",
+    "sha256": "4142b7c97bcc61173686577613c257de2bb368bc640af670c22af69ee417b83a"
+  },
+  {
+    "source": "拼车各场景-实验和图/results/03_patience/patience_10_known_training_rewards.csv",
+    "destination": "results_thesis/拼车各场景-实验和图/results/03_patience/patience_10_known_training_rewards.csv",
+    "sha256": "2c63404fcedeca8779f4e050c86e0927b82ae7d6c40f955fd94b90f8ffbc54ac"
+  },
+  {
+    "source": "拼车各场景-实验和图/results/03_patience/patience_5_known_windows.csv",
+    "destination": "results_thesis/拼车各场景-实验和图/results/03_patience/patience_5_known_windows.csv",
+    "sha256": "b6bc9c8e5f279ff6c64b63ed70fce95941197a5c1acb9ca08758c3167df1d1c4"
+  },
+  {
+    "source": "拼车各场景-实验和图/results/03_patience/patience_3_unknown_action_probabilities.csv",
+    "destination": "results_thesis/拼车各场景-实验和图/results/03_patience/patience_3_unknown_action_probabilities.csv",
+    "sha256": "34dcd9796b198c4f4bb1bf5735b1a82ec758a4c4d00a3f4b5835e78458ea7382"
+  },
+  {
+    "source": "拼车各场景-实验和图/results/03_patience/patience_3_known_windows.csv",
+    "destination": "results_thesis/拼车各场景-实验和图/results/03_patience/patience_3_known_windows.csv",
+    "sha256": "148f3e42d784754c6ada182b3c56bff091e192c556bf0fab58e06737b5d125aa"
+  },
+  {
+    "source": "拼车各场景-实验和图/results/03_patience/patience_5_known_training_rewards.csv",
+    "destination": "results_thesis/拼车各场景-实验和图/results/03_patience/patience_5_known_training_rewards.csv",
+    "sha256": "90e6a503e3ca8b3412eae319c7b2ebe54d04e2acfaf77143f7dc3abb51a54005"
+  },
+  {
+    "source": "拼车各场景-实验和图/results/03_patience/patience_10_unknown_windows.csv",
+    "destination": "results_thesis/拼车各场景-实验和图/results/03_patience/patience_10_unknown_windows.csv",
+    "sha256": "0bab904c6d7ea089f2b0734d37886e157ee7a212fc5f1ffda534480a7279cd3f"
+  },
+  {
+    "source": "拼车各场景-实验和图/results/03_patience/patience_known_comparison.csv",
+    "destination": "results_thesis/拼车各场景-实验和图/results/03_patience/patience_known_comparison.csv",
+    "sha256": "df4f8f843c1e1f585444fa6b81a32a662c4cff27578f89cd568709e586e64c0a"
+  },
+  {
+    "source": "拼车各场景-实验和图/results/03_patience/patience_5_unknown_action_probabilities.csv",
+    "destination": "results_thesis/拼车各场景-实验和图/results/03_patience/patience_5_unknown_action_probabilities.csv",
+    "sha256": "eb89cf9fc627601f09feaccd3c3782c374a48daaefc7a02c790ade9218ef01ab"
+  },
+  {
+    "source": "拼车各场景-实验和图/results/03_patience/patience_10_known_action_probabilities.csv",
+    "destination": "results_thesis/拼车各场景-实验和图/results/03_patience/patience_10_known_action_probabilities.csv",
+    "sha256": "f5a312ea8a52d35a3e96cde00155bc94da768fea6a7f594ce308cda6c6e85bb0"
+  },
+  {
+    "source": "拼车各场景-实验和图/results/03_patience/patience_10_unknown_training_rewards.csv",
+    "destination": "results_thesis/拼车各场景-实验和图/results/03_patience/patience_10_unknown_training_rewards.csv",
+    "sha256": "a8103e281179dc820b99cb78938e458204d9c7dd037d1671066059ec8d9e7855"
+  },
+  {
+    "source": "拼车各场景-实验和图/results/03_patience/patience_10_known_windows.csv",
+    "destination": "results_thesis/拼车各场景-实验和图/results/03_patience/patience_10_known_windows.csv",
+    "sha256": "4b7251bb84c34a59cacc9e697496da0d72b98b4915400c83121b17f7aa90856d"
+  },
+  {
+    "source": "拼车各场景-实验和图/results/03_patience/patience_5_unknown_training_rewards.csv",
+    "destination": "results_thesis/拼车各场景-实验和图/results/03_patience/patience_5_unknown_training_rewards.csv",
+    "sha256": "2295e730d7ba46015938045c145ae0fb9a81c090b5c1870223221454732125c3"
+  },
+  {
+    "source": "拼车各场景-实验和图/results/03_patience/patience_10_unknown_action_probabilities.csv",
+    "destination": "results_thesis/拼车各场景-实验和图/results/03_patience/patience_10_unknown_action_probabilities.csv",
+    "sha256": "91531e6b01cd2ba7b08b8f756a4d2c6a726a1df0b0c4a4991629c501a3e31c7c"
+  },
+  {
+    "source": "拼车各场景-实验和图/results/03_patience/patience_5_known_action_probabilities.csv",
+    "destination": "results_thesis/拼车各场景-实验和图/results/03_patience/patience_5_known_action_probabilities.csv",
+    "sha256": "f27ca3d3b80bd0abcf332511731e6c63af6bfd866cce0c0ba74c6687fe61560c"
+  },
+  {
+    "source": "拼车各场景-实验和图/results/03_patience/patience_3_known_action_probabilities.csv",
+    "destination": "results_thesis/拼车各场景-实验和图/results/03_patience/patience_3_known_action_probabilities.csv",
+    "sha256": "153088e3b5ea1f65b956eadae267e25d4f9de6ca44a91ba9e1865bbbdde4b85c"
+  },
+  {
+    "source": "拼车各场景-实验和图/results/03_patience/patience_3_unknown_training_rewards.csv",
+    "destination": "results_thesis/拼车各场景-实验和图/results/03_patience/patience_3_unknown_training_rewards.csv",
+    "sha256": "824251f85bc202bd8a9c6d446e720b85be7414c48aa5734192c315ce9335b69d"
+  },
+  {
+    "source": "拼车各场景-实验和图/results/03_patience/patience_3_unknown_windows.csv",
+    "destination": "results_thesis/拼车各场景-实验和图/results/03_patience/patience_3_unknown_windows.csv",
+    "sha256": "5fc8899f84c4766c4360b364792fb925d75bdfd094e2649fc3cb5a2c3b5b5c71"
+  },
+  {
+    "source": "拼车各场景-实验和图/results/03_patience/patience_5_unknown_windows.csv",
+    "destination": "results_thesis/拼车各场景-实验和图/results/03_patience/patience_5_unknown_windows.csv",
+    "sha256": "4170591b934d235b5290bc9eede994a1cb852a5d4861d59aeae3fc0e2b4e6f2b"
+  },
+  {
+    "source": "拼车各场景-实验和图/results/04_feature_selection/F1_count_action_probabilities.csv",
+    "destination": "results_thesis/拼车各场景-实验和图/results/04_feature_selection/F1_count_action_probabilities.csv",
+    "sha256": "9b19b0591aa94c16e10173fe40ee3d7c8b11e5b21751b4d7c922882ac1cf4f62"
+  },
+  {
+    "source": "拼车各场景-实验和图/results/04_feature_selection/F4_no_similarity_windows.csv",
+    "destination": "results_thesis/拼车各场景-实验和图/results/04_feature_selection/F4_no_similarity_windows.csv",
+    "sha256": "72e1e35e04730b8ba365ab4142d53948b874a316be670e28535bc4a542b16f7b"
+  },
+  {
+    "source": "拼车各场景-实验和图/results/04_feature_selection/F3_full_carpool_windows.csv",
+    "destination": "results_thesis/拼车各场景-实验和图/results/04_feature_selection/F3_full_carpool_windows.csv",
+    "sha256": "731996bbee939d3df875501787866a986f26ee97bc40f56b2dbac9f55b880648"
+  },
+  {
+    "source": "拼车各场景-实验和图/results/04_feature_selection/F1_count_windows.csv",
+    "destination": "results_thesis/拼车各场景-实验和图/results/04_feature_selection/F1_count_windows.csv",
+    "sha256": "1b11de36fab9bb6b764d9665c55977f680cc221727549531165cb76bfb78aca0"
+  },
+  {
+    "source": "拼车各场景-实验和图/results/04_feature_selection/F4_no_similarity_training_rewards.csv",
+    "destination": "results_thesis/拼车各场景-实验和图/results/04_feature_selection/F4_no_similarity_training_rewards.csv",
+    "sha256": "b3202239e235adda37f8415e27fb2609d8aebf67d14a0215c6feed2ad2eb4bf5"
+  },
+  {
+    "source": "拼车各场景-实验和图/results/04_feature_selection/F1_count_training_rewards.csv",
+    "destination": "results_thesis/拼车各场景-实验和图/results/04_feature_selection/F1_count_training_rewards.csv",
+    "sha256": "915fd0d1da89e9db604855d64c79e16568502e8d99f1cb60297faf4258db201e"
+  },
+  {
+    "source": "拼车各场景-实验和图/results/04_feature_selection/F4_no_similarity_action_probabilities.csv",
+    "destination": "results_thesis/拼车各场景-实验和图/results/04_feature_selection/F4_no_similarity_action_probabilities.csv",
+    "sha256": "3a8270027571384f1a02cf698f7d38f7fb8a948a192bd37cb5f8e653c21aa6eb"
+  },
+  {
+    "source": "拼车各场景-实验和图/results/04_feature_selection/F2_count_spatial_action_probabilities.csv",
+    "destination": "results_thesis/拼车各场景-实验和图/results/04_feature_selection/F2_count_spatial_action_probabilities.csv",
+    "sha256": "bc4e69ac39c42dad8ab58b7b010fb1467af994bccead35855af4eea303c24cbe"
+  },
+  {
+    "source": "拼车各场景-实验和图/results/04_feature_selection/F3_full_carpool_action_probabilities.csv",
+    "destination": "results_thesis/拼车各场景-实验和图/results/04_feature_selection/F3_full_carpool_action_probabilities.csv",
+    "sha256": "12683bdd4f75601f7633a281bd770538a7527f006a7a15f14ab6fcd28a9ebfcc"
+  },
+  {
+    "source": "拼车各场景-实验和图/results/04_feature_selection/feature_selection_results.csv",
+    "destination": "results_thesis/拼车各场景-实验和图/results/04_feature_selection/feature_selection_results.csv",
+    "sha256": "e8f1b5477b77130a9371c193600081cb0a1685d4c3ee40ca3accf1429ece082f"
+  },
+  {
+    "source": "拼车各场景-实验和图/results/04_feature_selection/F3_full_carpool_training_rewards.csv",
+    "destination": "results_thesis/拼车各场景-实验和图/results/04_feature_selection/F3_full_carpool_training_rewards.csv",
+    "sha256": "52a382ca322236f6ebd75026331b8d1de8aacfadd11f6e02472a305f0da9ed1e"
+  },
+  {
+    "source": "拼车各场景-实验和图/results/04_feature_selection/F2_count_spatial_training_rewards.csv",
+    "destination": "results_thesis/拼车各场景-实验和图/results/04_feature_selection/F2_count_spatial_training_rewards.csv",
+    "sha256": "b1a26496d0029c96cd4f35ea6eabb864275d9b1f6bb49f7fcedd7633f0f0bf98"
+  },
+  {
+    "source": "拼车各场景-实验和图/results/04_feature_selection/F2_count_spatial_windows.csv",
+    "destination": "results_thesis/拼车各场景-实验和图/results/04_feature_selection/F2_count_spatial_windows.csv",
+    "sha256": "62c83c4aac44b523a47e475be89b96db5dd4cb539dd4cbfd72e9c8e6d07e8080"
+  },
+  {
+    "source": "拼车各场景-实验和图/results/05_ablation/ablation_5_w_o_warm_start_windows.csv",
+    "destination": "results_thesis/拼车各场景-实验和图/results/05_ablation/ablation_5_w_o_warm_start_windows.csv",
+    "sha256": "b5ea4f81b2d3112d078a9deb155e1aef6128f1d3384308aaf2a60d660107dbe0"
+  },
+  {
+    "source": "拼车各场景-实验和图/results/05_ablation/ablation_5_full_warm_start_action_probabilities.csv",
+    "destination": "results_thesis/拼车各场景-实验和图/results/05_ablation/ablation_5_full_warm_start_action_probabilities.csv",
+    "sha256": "efe42f28642b60df7d6b2197c689d036f61fbac810fd731d176d24a2f4c79f7e"
+  },
+  {
+    "source": "拼车各场景-实验和图/results/05_ablation/ablation_5_full_warm_start_training_rewards.csv",
+    "destination": "results_thesis/拼车各场景-实验和图/results/05_ablation/ablation_5_full_warm_start_training_rewards.csv",
+    "sha256": "afec24568dd3dcb1c844537f6b8baae99b3307ad1868a6879873eede12359a54"
+  },
+  {
+    "source": "拼车各场景-实验和图/results/05_ablation/ablation_5_w_o_warm_start_action_probabilities.csv",
+    "destination": "results_thesis/拼车各场景-实验和图/results/05_ablation/ablation_5_w_o_warm_start_action_probabilities.csv",
+    "sha256": "8ef390f7ce6bc408bd9ed3874440479392a401d1ca58ee92c45cb95e55ff7551"
+  },
+  {
+    "source": "拼车各场景-实验和图/results/05_ablation/ablation_5_full_warm_start_windows.csv",
+    "destination": "results_thesis/拼车各场景-实验和图/results/05_ablation/ablation_5_full_warm_start_windows.csv",
+    "sha256": "e2c219c354c0cf538925d899b3185a590ad94bcc200ee425cb70ab6183095f2d"
+  },
+  {
+    "source": "拼车各场景-实验和图/results/05_ablation/ablation_5_w_o_warm_start_training_rewards.csv",
+    "destination": "results_thesis/拼车各场景-实验和图/results/05_ablation/ablation_5_w_o_warm_start_training_rewards.csv",
+    "sha256": "aa153c8490fff0c63d7095d5ba59f5e85cf284be61a2479794d8c1ab92f1072e"
+  },
+  {
+    "source": "拼车各场景-实验和图/results/01_balanced/balanced_3_action_probabilities.csv",
+    "destination": "results_thesis/拼车各场景-实验和图/results/01_balanced/balanced_3_action_probabilities.csv",
+    "sha256": "8af2e6fd2bdfc27cacb8b2494f0b36dfcfa6fc1abff8263183d7580074f0a75a"
+  },
+  {
+    "source": "拼车各场景-实验和图/results/01_balanced/balanced_10_training_rewards.csv",
+    "destination": "results_thesis/拼车各场景-实验和图/results/01_balanced/balanced_10_training_rewards.csv",
+    "sha256": "8a4bd1ccec51d0a59bcaaef6fa24196268021946e5ecb072c24e8649f8202bb7"
+  },
+  {
+    "source": "拼车各场景-实验和图/results/01_balanced/balanced_10_RL_warmstart_windows.csv",
+    "destination": "results_thesis/拼车各场景-实验和图/results/01_balanced/balanced_10_RL_warmstart_windows.csv",
+    "sha256": "9a6cfbb26a3df325183469ac77e07db45796fb6d23c072da26141fec10beddcb"
+  },
+  {
+    "source": "拼车各场景-实验和图/results/01_balanced/balanced_3_PoolKM_windows.csv",
+    "destination": "results_thesis/拼车各场景-实验和图/results/01_balanced/balanced_3_PoolKM_windows.csv",
+    "sha256": "7bd8cfbc4e52057e4cd99cb359ebbb223b926eb1fefbf6b3fc390c2d3624abec"
+  },
+  {
+    "source": "拼车各场景-实验和图/results/01_balanced/balanced_3_training_rewards.csv",
+    "destination": "results_thesis/拼车各场景-实验和图/results/01_balanced/balanced_3_training_rewards.csv",
+    "sha256": "6354ba3a9fa43024f34cd75ba8dbd2c7164111d30ecfebdc443d1a6d80f1ef1d"
+  },
+  {
+    "source": "拼车各场景-实验和图/results/01_balanced/balanced_5_PoolKM_windows.csv",
+    "destination": "results_thesis/拼车各场景-实验和图/results/01_balanced/balanced_5_PoolKM_windows.csv",
+    "sha256": "4dc2d59776904539c55fee2ac5ffcc01392b39d7830105d767e9bda370ae68a8"
+  },
+  {
+    "source": "拼车各场景-实验和图/results/01_balanced/balanced_10_PoolGS_windows.csv",
+    "destination": "results_thesis/拼车各场景-实验和图/results/01_balanced/balanced_10_PoolGS_windows.csv",
+    "sha256": "df0c04ef8981a2d0c88780c38060d51619fec3e22886b530a18adad477877d36"
+  },
+  {
+    "source": "拼车各场景-实验和图/results/01_balanced/balanced_10_action_probabilities.csv",
+    "destination": "results_thesis/拼车各场景-实验和图/results/01_balanced/balanced_10_action_probabilities.csv",
+    "sha256": "ea98b982a20753931b89cf9c049b192fec50e596d79537f9b8c76cb4f9b3199a"
+  },
+  {
+    "source": "拼车各场景-实验和图/results/01_balanced/balanced_3_RL_warmstart_windows.csv",
+    "destination": "results_thesis/拼车各场景-实验和图/results/01_balanced/balanced_3_RL_warmstart_windows.csv",
+    "sha256": "2a8985b89f688265e0c5d383eb90dc29c8983db0a597be7c49d1cddaebd745bb"
+  },
+  {
+    "source": "拼车各场景-实验和图/results/01_balanced/balanced_5_PoolGreedy_windows.csv",
+    "destination": "results_thesis/拼车各场景-实验和图/results/01_balanced/balanced_5_PoolGreedy_windows.csv",
+    "sha256": "4a2bcc411c7f1a6899443983c15b072f9c0d7c9549c52b3cc1d95837bf6d8abc"
+  },
+  {
+    "source": "拼车各场景-实验和图/results/01_balanced/balanced_5_PoolGS_windows.csv",
+    "destination": "results_thesis/拼车各场景-实验和图/results/01_balanced/balanced_5_PoolGS_windows.csv",
+    "sha256": "5f4be2c87b01e351b8098da524454da3b4535a04461ddba38224f22e0c170e16"
+  },
+  {
+    "source": "拼车各场景-实验和图/results/01_balanced/balanced_10_PoolGreedy_windows.csv",
+    "destination": "results_thesis/拼车各场景-实验和图/results/01_balanced/balanced_10_PoolGreedy_windows.csv",
+    "sha256": "a72b74234ff9d63d9926717b8eaa11b6c8a8f061a1d1fec27a06db3134d5a641"
+  },
+  {
+    "source": "拼车各场景-实验和图/results/01_balanced/balanced_5_RL_warmstart_windows.csv",
+    "destination": "results_thesis/拼车各场景-实验和图/results/01_balanced/balanced_5_RL_warmstart_windows.csv",
+    "sha256": "3d2c96d85f037d7fc542a7a35d56b60789f9c123c57597acab5d264c7b64676a"
+  },
+  {
+    "source": "拼车各场景-实验和图/results/01_balanced/balanced_10_PoolKM_windows.csv",
+    "destination": "results_thesis/拼车各场景-实验和图/results/01_balanced/balanced_10_PoolKM_windows.csv",
+    "sha256": "34cd8be7894b46e40452fc16c022cbccecf8af09d7474d03a0ac395abe881f15"
+  },
+  {
+    "source": "拼车各场景-实验和图/results/01_balanced/balanced_3_PoolGS_windows.csv",
+    "destination": "results_thesis/拼车各场景-实验和图/results/01_balanced/balanced_3_PoolGS_windows.csv",
+    "sha256": "2da23a690a2ce7789e1e743a4bd05faaea29c104fbc05eb790b422a4aa6f10ca"
+  },
+  {
+    "source": "拼车各场景-实验和图/results/01_balanced/balanced_5_action_probabilities.csv",
+    "destination": "results_thesis/拼车各场景-实验和图/results/01_balanced/balanced_5_action_probabilities.csv",
+    "sha256": "1f4af66a714c648a04d30a880dc63ea081f10ed894d19fdbc25720e9747d9343"
+  },
+  {
+    "source": "拼车各场景-实验和图/results/01_balanced/balanced_5_training_rewards.csv",
+    "destination": "results_thesis/拼车各场景-实验和图/results/01_balanced/balanced_5_training_rewards.csv",
+    "sha256": "3401fdd0478e884b6965e0118b408b72f17d21b666a57ab5a4f30b98366d2968"
+  },
+  {
+    "source": "拼车各场景-实验和图/results/01_balanced/balanced_3_PoolGreedy_windows.csv",
+    "destination": "results_thesis/拼车各场景-实验和图/results/01_balanced/balanced_3_PoolGreedy_windows.csv",
+    "sha256": "83989ce95a90c962e0fe1c25c2d4e60260e2c96a53c127e2144e2331af2f42e5"
+  },
+  {
+    "source": "拼车各场景-实验和图/figures/02_imbalanced/peak_choose.png",
+    "destination": "figures/拼车各场景-实验和图/figures/02_imbalanced/peak_choose.png",
+    "sha256": "6c649fb5f4ad831feceb7d06d2f1c0a63b681b7eb982527940bf3e7740f64929"
+  },
+  {
+    "source": "拼车各场景-实验和图/figures/02_imbalanced/peak_choose.pdf",
+    "destination": "figures/拼车各场景-实验和图/figures/02_imbalanced/peak_choose.pdf",
+    "sha256": "2329c26f97656e38e5a0ae29cbff4d038c2e90e3c76a214e5620912fa76490a5"
+  },
+  {
+    "source": "拼车各场景-实验和图/figures/02_imbalanced/offpeak_curve.pdf",
+    "destination": "figures/拼车各场景-实验和图/figures/02_imbalanced/offpeak_curve.pdf",
+    "sha256": "dedc401e30ef6f9f29166ff98cfe7f6b18b2a03abbeab50b0ef920e27b27b79b"
+  },
+  {
+    "source": "拼车各场景-实验和图/figures/02_imbalanced/offpeak_curve.png",
+    "destination": "figures/拼车各场景-实验和图/figures/02_imbalanced/offpeak_curve.png",
+    "sha256": "bd48c8e34f256e64d74106f9cc07c204e7cac7c724440833c09e8bed213904fe"
+  },
+  {
+    "source": "拼车各场景-实验和图/figures/02_imbalanced/peak_curve.png",
+    "destination": "figures/拼车各场景-实验和图/figures/02_imbalanced/peak_curve.png",
+    "sha256": "b72f661f3bb93b6719c74a9e5fd2b9577362193e9136f6a93ab471574afd5916"
+  },
+  {
+    "source": "拼车各场景-实验和图/figures/02_imbalanced/peak_curve.pdf",
+    "destination": "figures/拼车各场景-实验和图/figures/02_imbalanced/peak_curve.pdf",
+    "sha256": "b30a9b4cb62de0807c2a496f5affcb6a1e37f143010908ecd9a9154888d00f05"
+  },
+  {
+    "source": "拼车各场景-实验和图/figures/02_imbalanced/offpeak_choose.png",
+    "destination": "figures/拼车各场景-实验和图/figures/02_imbalanced/offpeak_choose.png",
+    "sha256": "251f3b33bf79fa365f4d0fa855dcf745af59ff25a3e5d42f5f4b953a3861046f"
+  },
+  {
+    "source": "拼车各场景-实验和图/figures/02_imbalanced/offpeak_choose.pdf",
+    "destination": "figures/拼车各场景-实验和图/figures/02_imbalanced/offpeak_choose.pdf",
+    "sha256": "e26ff7b3cea39e330031be6d86507e80319c2f827a65fe6f37ea7f713f7c8ff9"
+  },
+  {
+    "source": "拼车各场景-实验和图/figures/03_patience/patience_3_known_choose.png",
+    "destination": "figures/拼车各场景-实验和图/figures/03_patience/patience_3_known_choose.png",
+    "sha256": "677d7b3ae4ba5e57855a59e591fed7c6fcd063c295bf0baa854bb482f7d8d8de"
+  },
+  {
+    "source": "拼车各场景-实验和图/figures/03_patience/patience_3_known_choose.pdf",
+    "destination": "figures/拼车各场景-实验和图/figures/03_patience/patience_3_known_choose.pdf",
+    "sha256": "4ebc4054acbf2f19e1283f71d538574ecffd8f84b1299de19a40efe0ab2f57ec"
+  },
+  {
+    "source": "拼车各场景-实验和图/figures/03_patience/patience_5_unknown_curve.pdf",
+    "destination": "figures/拼车各场景-实验和图/figures/03_patience/patience_5_unknown_curve.pdf",
+    "sha256": "fcfe3edec709adab58640ce267d07752a4f3901c0b3f2c22dc4ef7d525a9df36"
+  },
+  {
+    "source": "拼车各场景-实验和图/figures/03_patience/patience_5_unknown_curve.png",
+    "destination": "figures/拼车各场景-实验和图/figures/03_patience/patience_5_unknown_curve.png",
+    "sha256": "f4ce3170b61350ea90cacf99bcec912e084f2a7d9972114c1e8af74f9af9953f"
+  },
+  {
+    "source": "拼车各场景-实验和图/figures/03_patience/patience_3_unknown_curve.png",
+    "destination": "figures/拼车各场景-实验和图/figures/03_patience/patience_3_unknown_curve.png",
+    "sha256": "da43a14d4dbc41855fd739df454492155d2341b0fca7c90980c4f5bc5e2c00ba"
+  },
+  {
+    "source": "拼车各场景-实验和图/figures/03_patience/patience_3_unknown_curve.pdf",
+    "destination": "figures/拼车各场景-实验和图/figures/03_patience/patience_3_unknown_curve.pdf",
+    "sha256": "4fa6d991c33e06840580a789d21a72551909ee15c38de6947e10682c1bbbb326"
+  },
+  {
+    "source": "拼车各场景-实验和图/figures/03_patience/patience_10_known_curve.png",
+    "destination": "figures/拼车各场景-实验和图/figures/03_patience/patience_10_known_curve.png",
+    "sha256": "54a7866df36856d375fd9e1bbfbed4f578715cf11d890f2e6352a23e4fe59617"
+  },
+  {
+    "source": "拼车各场景-实验和图/figures/03_patience/patience_10_known_curve.pdf",
+    "destination": "figures/拼车各场景-实验和图/figures/03_patience/patience_10_known_curve.pdf",
+    "sha256": "8ba671f5815e7444ca257dd27a519a7417d8cfe99b65b50957e38c454b7626f3"
+  },
+  {
+    "source": "拼车各场景-实验和图/figures/03_patience/patience_10_known_choose.png",
+    "destination": "figures/拼车各场景-实验和图/figures/03_patience/patience_10_known_choose.png",
+    "sha256": "3d689e0fac15ab1076c0aad6cbda05862f21e4ff7f6e45a59459a8ac3b029c5a"
+  },
+  {
+    "source": "拼车各场景-实验和图/figures/03_patience/patience_wait_comparison.pdf",
+    "destination": "figures/拼车各场景-实验和图/figures/03_patience/patience_wait_comparison.pdf",
+    "sha256": "9452afb910c3f0110b9f9cab8152ecc913cc19ed59006af47c9f036ffaf00449"
+  },
+  {
+    "source": "拼车各场景-实验和图/figures/03_patience/patience_5_unknown_choose.png",
+    "destination": "figures/拼车各场景-实验和图/figures/03_patience/patience_5_unknown_choose.png",
+    "sha256": "6aba4632ad4fea90c79f4fa34b5bed5cebbfbc313dd1d13f6ceda9b9c302620c"
+  },
+  {
+    "source": "拼车各场景-实验和图/figures/03_patience/patience_10_unknown_curve.png",
+    "destination": "figures/拼车各场景-实验和图/figures/03_patience/patience_10_unknown_curve.png",
+    "sha256": "2181f586da7c78df944734861a65268eb53d01a6b9753f1ccf8c90006929afc4"
+  },
+  {
+    "source": "拼车各场景-实验和图/figures/03_patience/patience_10_known_choose.pdf",
+    "destination": "figures/拼车各场景-实验和图/figures/03_patience/patience_10_known_choose.pdf",
+    "sha256": "a85f80e6a116d7132617f38a38e3f5c38a6674b91eb818dda7c0ded4ad22050f"
+  },
+  {
+    "source": "拼车各场景-实验和图/figures/03_patience/patience_5_unknown_choose.pdf",
+    "destination": "figures/拼车各场景-实验和图/figures/03_patience/patience_5_unknown_choose.pdf",
+    "sha256": "55a36f7e186461b30d9bdf8f9faa41da20b1e6ab88bd69c1d012d312fe68592e"
+  },
+  {
+    "source": "拼车各场景-实验和图/figures/03_patience/patience_wait_comparison.png",
+    "destination": "figures/拼车各场景-实验和图/figures/03_patience/patience_wait_comparison.png",
+    "sha256": "9bdcf4596e3dcbce1a98c954233f3e127f6c3433056409450568b8d8f62e27ea"
+  },
+  {
+    "source": "拼车各场景-实验和图/figures/03_patience/patience_10_unknown_curve.pdf",
+    "destination": "figures/拼车各场景-实验和图/figures/03_patience/patience_10_unknown_curve.pdf",
+    "sha256": "febdecefe49fce5a2665631886b28bb05e27dd78f5b123a37f5aec2c5b9859d8"
+  },
+  {
+    "source": "拼车各场景-实验和图/figures/03_patience/patience_3_known_curve.pdf",
+    "destination": "figures/拼车各场景-实验和图/figures/03_patience/patience_3_known_curve.pdf",
+    "sha256": "1b8597a3a1c6a18c17de4fede93ce216df59bcc4e2cd11046e3a0e4017a418d8"
+  },
+  {
+    "source": "拼车各场景-实验和图/figures/03_patience/patience_objective_comparison.png",
+    "destination": "figures/拼车各场景-实验和图/figures/03_patience/patience_objective_comparison.png",
+    "sha256": "8e99399a2d397d268a9eb2e89bec848a2b2dfee15d2200e03e34ed22a3014dea"
+  },
+  {
+    "source": "拼车各场景-实验和图/figures/03_patience/patience_5_known_choose.png",
+    "destination": "figures/拼车各场景-实验和图/figures/03_patience/patience_5_known_choose.png",
+    "sha256": "a0dab31214faea6146622a284e196b36a65a4fbf3aa5952592f61c7da0483e21"
+  },
+  {
+    "source": "拼车各场景-实验和图/figures/03_patience/patience_3_known_curve.png",
+    "destination": "figures/拼车各场景-实验和图/figures/03_patience/patience_3_known_curve.png",
+    "sha256": "a9dcec64c1966322e2b9b405a9c46cbd8b2d239a038831128155ed1ec792b289"
+  },
+  {
+    "source": "拼车各场景-实验和图/figures/03_patience/patience_objective_comparison.pdf",
+    "destination": "figures/拼车各场景-实验和图/figures/03_patience/patience_objective_comparison.pdf",
+    "sha256": "aa8565ae43b5d94c25d858976cc204b6f37fd640d88bc6a3f98385c4be755d16"
+  },
+  {
+    "source": "拼车各场景-实验和图/figures/03_patience/patience_5_known_choose.pdf",
+    "destination": "figures/拼车各场景-实验和图/figures/03_patience/patience_5_known_choose.pdf",
+    "sha256": "ef3e6022d1ff93079c00b127dc76cb3ff6fa05d01338de1a175072f7ac261bb9"
+  },
+  {
+    "source": "拼车各场景-实验和图/figures/03_patience/patience_3_unknown_choose.pdf",
+    "destination": "figures/拼车各场景-实验和图/figures/03_patience/patience_3_unknown_choose.pdf",
+    "sha256": "e2f55bdae17625208f88267b51b744cdc2b32349fccaffab569c3af642a617a4"
+  },
+  {
+    "source": "拼车各场景-实验和图/figures/03_patience/patience_5_known_curve.png",
+    "destination": "figures/拼车各场景-实验和图/figures/03_patience/patience_5_known_curve.png",
+    "sha256": "54270fa6e4ce760f3b1049c3933242930dc58c7f81a76d835646e37b3ee8cfbe"
+  },
+  {
+    "source": "拼车各场景-实验和图/figures/03_patience/patience_10_unknown_choose.png",
+    "destination": "figures/拼车各场景-实验和图/figures/03_patience/patience_10_unknown_choose.png",
+    "sha256": "5087b87ba34269bcc97ec5e01124d769058fb837bda97799b3bb94c29d7e9033"
+  },
+  {
+    "source": "拼车各场景-实验和图/figures/03_patience/patience_5_known_curve.pdf",
+    "destination": "figures/拼车各场景-实验和图/figures/03_patience/patience_5_known_curve.pdf",
+    "sha256": "39d234eaca3b73c64ea2920295dffda68d7b43cee327e6f8e7c33ee8d78f7f0c"
+  },
+  {
+    "source": "拼车各场景-实验和图/figures/03_patience/patience_10_unknown_choose.pdf",
+    "destination": "figures/拼车各场景-实验和图/figures/03_patience/patience_10_unknown_choose.pdf",
+    "sha256": "f3ab52f8aeec779413cf1860404df72e7f199d0059615cbc076f68a09a07d175"
+  },
+  {
+    "source": "拼车各场景-实验和图/figures/03_patience/patience_3_unknown_choose.png",
+    "destination": "figures/拼车各场景-实验和图/figures/03_patience/patience_3_unknown_choose.png",
+    "sha256": "cd7e2dd0198931266c754d1a8aafb380012f49b0817cce21aebd3823ba170eb4"
+  },
+  {
+    "source": "拼车各场景-实验和图/figures/04_feature_selection/F3_full_carpool_choose.pdf",
+    "destination": "figures/拼车各场景-实验和图/figures/04_feature_selection/F3_full_carpool_choose.pdf",
+    "sha256": "03ff51afefb9e3cb76913317e14d0859a7d1e6cd9cc115a38d6f7e4c1b86384d"
+  },
+  {
+    "source": "拼车各场景-实验和图/figures/04_feature_selection/feature_selection_objective.pdf",
+    "destination": "figures/拼车各场景-实验和图/figures/04_feature_selection/feature_selection_objective.pdf",
+    "sha256": "7170957906cf14272b4ed3a72a837543644dd1c698dc2082f464ade4cc9c6173"
+  },
+  {
+    "source": "拼车各场景-实验和图/figures/04_feature_selection/F3_full_carpool_choose.png",
+    "destination": "figures/拼车各场景-实验和图/figures/04_feature_selection/F3_full_carpool_choose.png",
+    "sha256": "0be183d1969ad9e22f10f9f41066b75bb272df2896eee8439bdbd122ed1dd25d"
+  },
+  {
+    "source": "拼车各场景-实验和图/figures/04_feature_selection/feature_selection_objective.png",
+    "destination": "figures/拼车各场景-实验和图/figures/04_feature_selection/feature_selection_objective.png",
+    "sha256": "0f1ce75243872459d0adeb8cfa9f0daf33644a76cc94ddce19364284c2da3ad8"
+  },
+  {
+    "source": "拼车各场景-实验和图/figures/04_feature_selection/F2_count_spatial_choose.pdf",
+    "destination": "figures/拼车各场景-实验和图/figures/04_feature_selection/F2_count_spatial_choose.pdf",
+    "sha256": "1d89c0db5bff20294b7737dea4bd01ed9c0152694ad35fb4841d3d775e8592e9"
+  },
+  {
+    "source": "拼车各场景-实验和图/figures/04_feature_selection/F2_count_spatial_choose.png",
+    "destination": "figures/拼车各场景-实验和图/figures/04_feature_selection/F2_count_spatial_choose.png",
+    "sha256": "f877a9b9b4ba4dfb6f5e11f0a4007f7434c3cf52737c48948cd27118f3bd1de1"
+  },
+  {
+    "source": "拼车各场景-实验和图/figures/04_feature_selection/F1_count_choose.pdf",
+    "destination": "figures/拼车各场景-实验和图/figures/04_feature_selection/F1_count_choose.pdf",
+    "sha256": "08c96c26459b715285e39cb59bf8534bd294c48bf13dc9111dc64715e9bf7356"
+  },
+  {
+    "source": "拼车各场景-实验和图/figures/04_feature_selection/F3_full_carpool_curve.pdf",
+    "destination": "figures/拼车各场景-实验和图/figures/04_feature_selection/F3_full_carpool_curve.pdf",
+    "sha256": "572ba3a26a53d8ff07906995e4ce8bb15d8dd0ba4d31554849462d0617ac3abc"
+  },
+  {
+    "source": "拼车各场景-实验和图/figures/04_feature_selection/F3_full_carpool_curve.png",
+    "destination": "figures/拼车各场景-实验和图/figures/04_feature_selection/F3_full_carpool_curve.png",
+    "sha256": "2a1a06cfdf5a8d52a80b8c3e3fd76474cc4d0b2a28327d72b8f4290c7095c979"
+  },
+  {
+    "source": "拼车各场景-实验和图/figures/04_feature_selection/F1_count_choose.png",
+    "destination": "figures/拼车各场景-实验和图/figures/04_feature_selection/F1_count_choose.png",
+    "sha256": "2253e3eb1e68081f1b7a5afa02c29278c64cf741fc358c44df561184aeea1a38"
+  },
+  {
+    "source": "拼车各场景-实验和图/figures/04_feature_selection/F1_count_curve.png",
+    "destination": "figures/拼车各场景-实验和图/figures/04_feature_selection/F1_count_curve.png",
+    "sha256": "9828cb8e11734bf01581083232e33b1ee7a94996865651be217054fe7657e98f"
+  },
+  {
+    "source": "拼车各场景-实验和图/figures/04_feature_selection/F1_count_curve.pdf",
+    "destination": "figures/拼车各场景-实验和图/figures/04_feature_selection/F1_count_curve.pdf",
+    "sha256": "0d770e2040a46a876f881d5d409ded5239747251a95ff472d193913e9d4ca0cf"
+  },
+  {
+    "source": "拼车各场景-实验和图/figures/04_feature_selection/F4_no_similarity_curve.png",
+    "destination": "figures/拼车各场景-实验和图/figures/04_feature_selection/F4_no_similarity_curve.png",
+    "sha256": "835bda54defb0b432b36214a4861fb7cf4cc0f792ac11fb8ecceabee03efac41"
+  },
+  {
+    "source": "拼车各场景-实验和图/figures/04_feature_selection/F4_no_similarity_curve.pdf",
+    "destination": "figures/拼车各场景-实验和图/figures/04_feature_selection/F4_no_similarity_curve.pdf",
+    "sha256": "8f39c8bb5d8be7f97e4f35b79e789511902bd4d2a39e3ef4b37b25fe25f847b5"
+  },
+  {
+    "source": "拼车各场景-实验和图/figures/04_feature_selection/F4_no_similarity_choose.pdf",
+    "destination": "figures/拼车各场景-实验和图/figures/04_feature_selection/F4_no_similarity_choose.pdf",
+    "sha256": "95b19f404cf0482963d020113b818af22d3f133f01b41f9b4ed18be93e4eb8f8"
+  },
+  {
+    "source": "拼车各场景-实验和图/figures/04_feature_selection/F4_no_similarity_choose.png",
+    "destination": "figures/拼车各场景-实验和图/figures/04_feature_selection/F4_no_similarity_choose.png",
+    "sha256": "e81d65f1ffbcf81ee7d68854270fa601fcbc927ab0f581dd4c333a9d947d59ab"
+  },
+  {
+    "source": "拼车各场景-实验和图/figures/04_feature_selection/F2_count_spatial_curve.pdf",
+    "destination": "figures/拼车各场景-实验和图/figures/04_feature_selection/F2_count_spatial_curve.pdf",
+    "sha256": "e7b906f6eb573e99ca40b8b7d60c0c0748e25c16e6e493e4074b167e93ae152f"
+  },
+  {
+    "source": "拼车各场景-实验和图/figures/04_feature_selection/F2_count_spatial_curve.png",
+    "destination": "figures/拼车各场景-实验和图/figures/04_feature_selection/F2_count_spatial_curve.png",
+    "sha256": "eee21572ee689ad6198a7bbebdb92dc8e9160bc3cac5f507785a3fd95a9fb830"
+  },
+  {
+    "source": "拼车各场景-实验和图/figures/05_ablation/ablation_5_w_o_warm_start_curve.pdf",
+    "destination": "figures/拼车各场景-实验和图/figures/05_ablation/ablation_5_w_o_warm_start_curve.pdf",
+    "sha256": "b361a8bafd29aeedb2d37bc3572b4db51b94b3e52f821b8e5433c941967b6f37"
+  },
+  {
+    "source": "拼车各场景-实验和图/figures/05_ablation/ablation_5_full_warm_start_curve.pdf",
+    "destination": "figures/拼车各场景-实验和图/figures/05_ablation/ablation_5_full_warm_start_curve.pdf",
+    "sha256": "eb796bd7c063b66e9a69ea4a1a4991ee6813523c64e6790a75ba6c02f8f77fec"
+  },
+  {
+    "source": "拼车各场景-实验和图/figures/05_ablation/ablation_5_full_warm_start_choose.png",
+    "destination": "figures/拼车各场景-实验和图/figures/05_ablation/ablation_5_full_warm_start_choose.png",
+    "sha256": "d52cf2e174e2d45b6fead379dd5b7efa76276a3019b5b9e316ac8bc122ef815d"
+  },
+  {
+    "source": "拼车各场景-实验和图/figures/05_ablation/ablation_5_full_warm_start_curve.png",
+    "destination": "figures/拼车各场景-实验和图/figures/05_ablation/ablation_5_full_warm_start_curve.png",
+    "sha256": "3410b100e318d2dbb47d0c029e98290baadac6f91729933eea5ff5fa659c209c"
+  },
+  {
+    "source": "拼车各场景-实验和图/figures/05_ablation/ablation_5_full_warm_start_choose.pdf",
+    "destination": "figures/拼车各场景-实验和图/figures/05_ablation/ablation_5_full_warm_start_choose.pdf",
+    "sha256": "984bc9bb16561ae421dea5eb91a7552fb6c7966968931f143cb2df1694e8e174"
+  },
+  {
+    "source": "拼车各场景-实验和图/figures/01_balanced/balanced_5_curve.png",
+    "destination": "figures/拼车各场景-实验和图/figures/01_balanced/balanced_5_curve.png",
+    "sha256": "be7a118ec1148802c5ffc27692045a9f6c8bbf52a2979f16b369191e4058ed9b"
+  },
+  {
+    "source": "拼车各场景-实验和图/figures/01_balanced/balanced_5_curve.pdf",
+    "destination": "figures/拼车各场景-实验和图/figures/01_balanced/balanced_5_curve.pdf",
+    "sha256": "61f8eb0892a5562ccf4cef737fa62c12e64957feff2519dd33624d400a870eac"
+  },
+  {
+    "source": "拼车各场景-实验和图/figures/01_balanced/balanced_3_curve.png",
+    "destination": "figures/拼车各场景-实验和图/figures/01_balanced/balanced_3_curve.png",
+    "sha256": "43edb31135e3736596717e74dcd192e8c54dae9d964bcf65b1773b26b7491b9c"
+  },
+  {
+    "source": "拼车各场景-实验和图/figures/01_balanced/balanced_5_choose.png",
+    "destination": "figures/拼车各场景-实验和图/figures/01_balanced/balanced_5_choose.png",
+    "sha256": "5f9c14cf3c662d3b4e11573a5f4f6e07f39fde214b9987a364cbf3f72b85739d"
+  },
+  {
+    "source": "拼车各场景-实验和图/figures/01_balanced/balanced_3_curve.pdf",
+    "destination": "figures/拼车各场景-实验和图/figures/01_balanced/balanced_3_curve.pdf",
+    "sha256": "935143c7a73462a88edcb137f6f866c58628e309abccd196c5da871fadbcbced"
+  },
+  {
+    "source": "拼车各场景-实验和图/figures/01_balanced/balanced_5_choose.pdf",
+    "destination": "figures/拼车各场景-实验和图/figures/01_balanced/balanced_5_choose.pdf",
+    "sha256": "0b151f0e6c8cd490ce22b869a1cb7008b5f61cbd281524672fced6bb13b79ebf"
+  },
+  {
+    "source": "拼车各场景-实验和图/figures/01_balanced/balanced_10_curve.png",
+    "destination": "figures/拼车各场景-实验和图/figures/01_balanced/balanced_10_curve.png",
+    "sha256": "adfef65ec87f7f245207a84fe50cfdf9124192e1697e7a7277a8d8a00bd94411"
+  },
+  {
+    "source": "拼车各场景-实验和图/figures/01_balanced/balanced_10_curve.pdf",
+    "destination": "figures/拼车各场景-实验和图/figures/01_balanced/balanced_10_curve.pdf",
+    "sha256": "459ae4e6930dcd48e57b31f88b81d503f29eae63197999f813e6412ad624dfb8"
+  },
+  {
+    "source": "拼车各场景-实验和图/figures/01_balanced/balanced_10_choose.pdf",
+    "destination": "figures/拼车各场景-实验和图/figures/01_balanced/balanced_10_choose.pdf",
+    "sha256": "090beb49fad652a38b2e29088c97a43283812c6da83c589639f80531b1572c42"
+  },
+  {
+    "source": "拼车各场景-实验和图/figures/01_balanced/balanced_3_choose.pdf",
+    "destination": "figures/拼车各场景-实验和图/figures/01_balanced/balanced_3_choose.pdf",
+    "sha256": "1730c43cb662606333f2c5cc4e49f57dc39e70db473b393375a29ded465f28fb"
+  },
+  {
+    "source": "拼车各场景-实验和图/figures/01_balanced/balanced_3_choose.png",
+    "destination": "figures/拼车各场景-实验和图/figures/01_balanced/balanced_3_choose.png",
+    "sha256": "a4c950006c0c6fc0838377593e8cc8367ae89cb11ebb3e4a140a231f3a6c5680"
+  },
+  {
+    "source": "拼车各场景-实验和图/figures/01_balanced/balanced_10_choose.png",
+    "destination": "figures/拼车各场景-实验和图/figures/01_balanced/balanced_10_choose.png",
+    "sha256": "39672fae9326a4317a6666cfb331e5446de96f232b432124aac821b204f44977"
+  },
+  {
+    "source": "常规网约车-耐心图/docs/README.txt",
+    "destination": "results_thesis/常规网约车-耐心图/docs/README.txt",
+    "sha256": "a7994fce11eeb700d8dceabac78f5711420adc1357ef8a0c7ece5360d0d0138c"
+  },
+  {
+    "source": "常规网约车-耐心图/figures/waiting_time_comparison.png",
+    "destination": "figures/常规网约车-耐心图/figures/waiting_time_comparison.png",
+    "sha256": "04ba85dc091247481dae7bbe2c6093de15473ec94e46cb39fa5173b88d0e3b94"
+  },
+  {
+    "source": "常规网约车-耐心图/figures/success_rate_comparison.png",
+    "destination": "figures/常规网约车-耐心图/figures/success_rate_comparison.png",
+    "sha256": "8acb47fe2b814336bbbf3126d8287a3084657caa3f08f5fb0373a7596104d70b"
+  },
+  {
+    "source": "常规网约车-耐心图/figures/objective_value_comparison.png",
+    "destination": "figures/常规网约车-耐心图/figures/objective_value_comparison.png",
+    "sha256": "f5d276322b74943766eb66393d0122265f3e2f8881cb2576ff5c4339f1b5d736"
+  },
+  {
+    "source": "常规网约车-耐心图/figures/patience.png",
+    "destination": "figures/常规网约车-耐心图/figures/patience.png",
+    "sha256": "df681c3f86f418e4aed4ee7011875ac3591f588fc9290ed2de40431186adbead"
+  },
+  {
+    "source": "常规网约车-耐心图/figures/response_rate_comparison.png",
+    "destination": "figures/常规网约车-耐心图/figures/response_rate_comparison.png",
+    "sha256": "84792ffe1af55f00bfb37fbf2c193bfb2129e80ff127776f88f7784dc485602d"
+  },
+  {
+    "source": "常规网约车-耐心图/data/rl_selector_patience_known_vs_unknown.csv",
+    "destination": "results_thesis/常规网约车-耐心图/data/rl_selector_patience_known_vs_unknown.csv",
+    "sha256": "4623c946400e407661d824671ee241c4f25ab831c592425310793d2d308efa98"
+  },
+  {
+    "source": "常规网约车-极端场景实验/configs/imbalanced_unknown_patience_config.json",
+    "destination": "results_thesis/常规网约车-极端场景实验/configs/imbalanced_unknown_patience_config.json",
+    "sha256": "c66a3a71ee7f5554464817a7cb44fd78b3b9b468d06c9557381789e404c85e18"
+  },
+  {
+    "source": "常规网约车-极端场景实验/data/imbalanced_unknown_patience_results.csv",
+    "destination": "results_thesis/常规网约车-极端场景实验/data/imbalanced_unknown_patience_results.csv",
+    "sha256": "6a9566a37fd65c2039e09f1b300b8ac709b1d4cba9893d0995f18eacf3f973ad"
+  }
+]

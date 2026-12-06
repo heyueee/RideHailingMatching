@@ -1,0 +1,51 @@
+{
+  "experiment_name": "balanced_arrival_rl_selector_with_patience",
+  "map": {
+    "width_km": 4.0,
+    "height_km": 4.0,
+    "grid_size": [100, 100],
+    "spatial_distribution": "uniform"
+  },
+  "vehicle": {
+    "speed_kmh": 25.0,
+    "distance_metric": "manhattan"
+  },
+  "arrival_rates": {
+    "balanced_rates_per_second": [3, 5, 10],
+    "arrival_std_ratio": 0.55,
+    "passenger_rate_equals_driver_rate": true
+  },
+  "patience": {
+    "delay_time_seconds": 10.0,
+    "delay_patience_distribution": "truncated_normal",
+    "delay_patience_mean_seconds": 18.0,
+    "delay_patience_std_seconds": 5.0,
+    "delay_patience_min_seconds": 1.0,
+    "delay_patience_max_seconds": 60.0,
+    "waiting_patience_distribution": "truncated_normal",
+    "waiting_patience_mean_seconds": 210.0,
+    "waiting_patience_std_seconds": 70.0,
+    "waiting_patience_min_seconds": 30.0,
+    "waiting_patience_max_seconds": 600.0
+  },
+  "reward": {
+    "base_order_reward_V": 600.0,
+    "runtime_penalty_lambda": 60.0,
+    "runtime_normalization_epsilon": 1e-9,
+    "objective": "sum_matched_rewards_plus_delay_penalty_minus_runtime_penalty"
+  },
+  "algorithms": ["Greedy", "KM", "GS", "RL-Selector"],
+  "state_features": [
+    "current_passenger_count",
+    "current_driver_count",
+    "supply_demand_ratio",
+    "mean_candidate_manhattan_distance",
+    "std_candidate_manhattan_distance",
+    "passenger_arrival_rate",
+    "driver_arrival_rate"
+  ],
+  "references": [
+    "Ke et al. 2020, Learning to delay in ride-sourcing systems: A multi-agent deep reinforcement learning framework, TKDE",
+    "Yue et al. 2024, An End-to-End Reinforcement Learning Based Approach for Micro-View Order-Dispatching in Ride-Hailing, CIKM"
+  ]
+}

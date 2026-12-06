@@ -1,0 +1,27 @@
+\begin{table}
+\caption{滴滴成都真实数据集实验结果}
+\label{tab:didi-real-results}
+\begin{tabular}{llllllll}
+\toprule
+method & response & success & wait_s & runtime_ms & runtime_norm & detour_s & objective \\
+\midrule
+PoolGreedy & 0.876 & 0.706 & 117.365 & 34.135 & 0.000 & 56.979 & 246.093 \\
+PoolKM & 0.876 & 0.800 & 91.856 & 127.324 & 1.000 & 32.566 & 314.700 \\
+PoolGS & 0.876 & 0.771 & 97.966 & 59.762 & 0.279 & 37.026 & 312.604 \\
+RL-Selector-Warm & 0.877 & 0.791 & 93.413 & 102.901 & 0.702 & 34.247 & 316.779 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+
+\begin{table}
+\caption{滴滴成都真实数据集Oracle Gap分析}
+\label{tab:didi-real-oracle}
+\begin{tabular}{llllllllllll}
+\toprule
+oracle_objective & best_fixed & best_fixed_objective & rl_objective & relative_oracle_gap & oracle_PoolGreedy & oracle_PoolKM & oracle_PoolGS & rl_select_PoolGreedy & rl_select_PoolKM & rl_select_PoolGS & oracle_accuracy \\
+\midrule
+316.785 & PoolKM & 314.700 & 316.779 & 0.000 & 0.000 & 0.595 & 0.405 & 0.000 & 0.589 & 0.411 & 0.994 \\
+\bottomrule
+\end{tabular}
+\end{table}

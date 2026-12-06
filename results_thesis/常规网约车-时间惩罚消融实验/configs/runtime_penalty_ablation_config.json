@@ -1,0 +1,32 @@
+{
+  "experiment_name": "runtime_penalty_ablation",
+  "purpose": "Compare full RL-Selector with runtime penalty against RL-Selector trained without runtime penalty.",
+  "training_settings": {
+    "full_model_runtime_lambda": 60,
+    "ablation_runtime_lambda": 0
+  },
+  "evaluation_setting": {
+    "eval_runtime_lambda": 60,
+    "reason": "Both models are evaluated under the same full objective for fair comparison."
+  },
+  "shared_parameters": {
+    "map_size": "4km x 4km",
+    "grid": "100 x 100",
+    "vehicle_speed": "25 km/h",
+    "distance_metric": "Manhattan distance",
+    "delay_time": "10s",
+    "arrival_rates": [
+      3,
+      5,
+      10
+    ],
+    "delay_patience": "N(18,5^2), clipped to [1,60]s",
+    "waiting_patience": "N(210,70^2), clipped to [30,600]s",
+    "algorithms": [
+      "Greedy",
+      "KM",
+      "GS"
+    ],
+    "selector": "DQN-style RL-Selector"
+  }
+}

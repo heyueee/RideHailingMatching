@@ -1,0 +1,63 @@
+{
+  "config": {
+    "name": "demo",
+    "source": "synthetic",
+    "mode": "regular",
+    "seed": 42,
+    "gamma": 0,
+    "map_km": 4.0,
+    "grid": 100,
+    "speed_kmh": 25.0,
+    "window_seconds": 10,
+    "passenger_rate": 5,
+    "driver_rate": 5,
+    "rate_std": 0.55,
+    "max_nodes": 35,
+    "delay": [
+      10,
+      2,
+      1,
+      30
+    ],
+    "delay_patience": [
+      18,
+      5,
+      1,
+      60
+    ],
+    "wait_patience": [
+      210,
+      70,
+      30,
+      600
+    ],
+    "patience_known": false,
+    "patience_source": "distribution",
+    "base_reward": 600,
+    "train_penalty": 60,
+    "eval_penalty": 60,
+    "reward_scale": 600,
+    "features": "F3",
+    "direction_weight": 1.0,
+    "train_windows": 50,
+    "valid_windows": 15,
+    "test_windows": 20,
+    "steps": 500,
+    "warm_steps": 0,
+    "hidden": 32,
+    "learning_rate": 0.001,
+    "replay_size": 10000,
+    "batch_size": 32,
+    "epsilon_end": 0.05,
+    "validate_every": 50,
+    "timing_repeats": 1,
+    "train_fraction": 0.7,
+    "valid_fraction": 0.2
+  },
+  "config_hash": "ab9604dbeac7c75ca4fdefc14599c1b288508f71705f3a76b17598b2bb273ceb",
+  "python": "3.12.14 (main, Aug 25 2026, 13:50:33) [Clang 22.1.3 ]",
+  "platform": "macOS-26.4-arm64-arm-64bit",
+  "numpy": "2.5.5",
+  "step": 350,
+  "validation_objective": 10366.20123540479
+}

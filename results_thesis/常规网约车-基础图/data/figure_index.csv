@@ -1,0 +1,7 @@
+rate,figure_type,file
+3,convergence,convergence_rate_3.png
+3,action_probabilities,action_probabilities_rate_3.png
+5,convergence,convergence_rate_5.png
+5,action_probabilities,action_probabilities_rate_5.png
+10,convergence,convergence_rate_10.png
+10,action_probabilities,action_probabilities_rate_10.png

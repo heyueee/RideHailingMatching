@@ -1,0 +1,71 @@
+
+% Patience-known experiment tables
+
+\begin{table}[htbp]
+    \centering
+    \caption{耐心已知条件下不同算法性能对比}
+    \begin{tabular}{cccccc}
+        \hline
+        到达率$\lambda$ & 模型 & 响应率 & 成功率 & 平均等待时间 & 平均目标函数值 \\
+        \hline
+        3人/秒 & Greedy & 0.747 & 0.747 & 70.12秒 & 388.92 \\
+        3人/秒 & KM & 0.755 & 0.755 & 50.15秒 & 411.00 \\
+        3人/秒 & GS & 0.740 & 0.740 & 50.05秒 & 404.60 \\
+        3人/秒 & RL-Selector & 0.754 & 0.754 & 50.36秒 & 411.20 \\
+        \hline
+        5人/秒 & Greedy & 0.795 & 0.795 & 64.72秒 & 418.89 \\
+        5人/秒 & KM & 0.798 & 0.798 & 39.90秒 & 444.02 \\
+        5人/秒 & GS & 0.790 & 0.790 & 40.49秒 & 439.97 \\
+        5人/秒 & RL-Selector & 0.798 & 0.798 & 40.03秒 & 444.75 \\
+        \hline
+        10人/秒 & Greedy & 0.753 & 0.753 & 49.77秒 & 406.57 \\
+        10人/秒 & KM & 0.755 & 0.755 & 31.02秒 & 425.78 \\
+        10人/秒 & GS & 0.749 & 0.749 & 31.53秒 & 422.80 \\
+        10人/秒 & RL-Selector & 0.755 & 0.755 & 31.11秒 & 426.10 \\
+        \hline
+    \end{tabular}
+\end{table}
+
+\begin{table}[htbp]
+    \centering
+    \caption{耐心已知条件下不同算法运行时间对比}
+    \begin{tabular}{ccc}
+        \hline
+        到达率$\lambda$ & 模型 & 平均运行时间 \\
+        \hline
+        3人/秒 & Greedy & 12.91 ms \\
+        3人/秒 & KM & 134.93 ms \\
+        3人/秒 & GS & 18.14 ms \\
+        3人/秒 & RL-Selector & 103.94 ms \\
+        \hline
+        5人/秒 & Greedy & 24.28 ms \\
+        5人/秒 & KM & 513.10 ms \\
+        5人/秒 & GS & 33.03 ms \\
+        5人/秒 & RL-Selector & 348.43 ms \\
+        \hline
+        10人/秒 & Greedy & 82.04 ms \\
+        10人/秒 & KM & 4411.53 ms \\
+        10人/秒 & GS & 108.66 ms \\
+        10人/秒 & RL-Selector & 3222.76 ms \\
+        \hline
+    \end{tabular}
+\end{table}
+
+\begin{table}[htbp]
+    \centering
+    \caption{RL-Selector在耐心未知与耐心已知条件下的性能对比}
+    \begin{tabular}{cccccc}
+        \hline
+        到达率$\lambda$ & 设置 & 响应率 & 成功率 & 平均等待时间 & 平均目标函数值 \\
+        \hline
+        3人/秒 & 耐心未知 & 0.737 & 0.664 & 89.12秒 & 328.90 \\
+        3人/秒 & 耐心已知 & 0.754 & 0.754 & 50.36秒 & 411.20 \\
+        \hline
+        5人/秒 & 耐心未知 & 0.753 & 0.719 & 70.11秒 & 374.93 \\
+        5人/秒 & 耐心已知 & 0.798 & 0.798 & 40.03秒 & 444.75 \\
+        \hline
+        10人/秒 & 耐心未知 & 0.761 & 0.778 & 56.12秒 & 418.87 \\
+        10人/秒 & 耐心已知 & 0.755 & 0.755 & 31.11秒 & 426.10 \\
+        \hline
+    \end{tabular}
+\end{table}

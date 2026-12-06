@@ -1,0 +1,40 @@
+{
+  "dataset": "NYC TLC Yellow Taxi Trip Record, 2026-04",
+  "change_from_previous_experiment": "Increase runtime penalty weight to punish high-runtime algorithms, especially GS in this implementation.",
+  "runtime_penalty_lambda": 5000,
+  "previous_runtime_penalty_lambda": 60,
+  "matching_window": "5 minutes",
+  "sampled_windows": 240,
+  "train_windows": 168,
+  "test_windows": 72,
+  "max_nodes_per_window": 150,
+  "passenger_appearance": "tpep_pickup_datetime and PULocationID",
+  "driver_appearance": "previous-window tpep_dropoff_datetime and DOLocationID",
+  "distance": "median observed trip_distance between driver zone and passenger pickup zone in April 2026 data",
+  "other_parameters": {
+    "vehicle_speed_kmh": 25,
+    "delay_time_s": 10,
+    "delay_patience": "Truncated normal N(18,5^2), clipped to [1,60] seconds",
+    "waiting_patience": "Truncated normal N(210,70^2), clipped to [30,600] seconds",
+    "base_reward_V": 600,
+    "algorithms": [
+      "Greedy",
+      "KM",
+      "GS"
+    ]
+  },
+  "rl_selector_action_distribution": [
+    {
+      "algorithm": "Greedy",
+      "selection_ratio": 0.027777777777777776
+    },
+    {
+      "algorithm": "KM",
+      "selection_ratio": 0.5694444444444444
+    },
+    {
+      "algorithm": "GS",
+      "selection_ratio": 0.4027777777777778
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "seed": 20260602,
+  "lambda": 35.0,
+  "episodes": 10000,
+  "warm_start_episodes": 2500,
+  "test_windows": "all hourly windows from uploaded DiDi Chengdu week",
+  "algorithms": [
+    "PoolGreedy",
+    "PoolKM",
+    "PoolGS"
+  ],
+  "chengdu_bounds": {
+    "lon_min": 102.5,
+    "lon_max": 105.5,
+    "lat_min": 29.5,
+    "lat_max": 31.8
+  },
+  "base_reward": 600.0,
+  "driver_scale_policy": "effective_drivers = distribute_value * (0.44 * total_demand / total_distribute)",
+  "runtime_normalization": "per-window min-max over candidate algorithms",
+  "method": "RL-Selector-Warm = oracle imitation warm start + RL fine tuning"
+}

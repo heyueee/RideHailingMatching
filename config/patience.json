@@ -1,0 +1,15 @@
+{
+  "task": "patience",
+  "seed": 42,
+  "samples": 3000,
+  "trees": 40,
+  "depths": [
+    4,
+    8,
+    null
+  ],
+  "delay_noise": 2,
+  "wait_noise": 20,
+  "csv": null,
+  "name": "patience"
+}

@@ -1,0 +1,4 @@
+arrival_rate,response_unknown,response_known,success_unknown,success_known,waiting_unknown,waiting_known,objective_unknown,objective_known
+3,0.737,0.754,0.664,0.754,89.12,50.36,328.9,411.2
+5,0.753,0.798,0.719,0.798,70.11,40.03,374.93,444.75
+10,0.761,0.755,0.778,0.755,56.12,31.11,418.87,426.1

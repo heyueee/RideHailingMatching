@@ -1,0 +1,11 @@
+{
+  "oracle_objective": 9217.043663578403,
+  "rl_objective": 9044.773361099229,
+  "absolute_gap": 172.27030247917355,
+  "relative_gap_percent": 1.8690407550081167,
+  "best_fixed": "GMPA-KM",
+  "best_fixed_objective": 9080.89850147867,
+  "rl_improvement": -36.12514037944129,
+  "oracle_accuracy": 0.55,
+  "note": "Oracle是相同窗口和同一候选库的事后上界；目标值中的时间惩罚仅计匹配算法，模型决策开销另列。"
+}

@@ -1,0 +1,61 @@
+{
+  "experiment_name": "patience_known_ride_hailing_matching",
+  "map": {
+    "size_km": [
+      4,
+      4
+    ],
+    "grid": [
+      100,
+      100
+    ],
+    "spatial_distribution": "uniform random"
+  },
+  "traffic": {
+    "vehicle_speed_kmh": 25,
+    "distance_metric": "Manhattan distance",
+    "delay_time_s": 10,
+    "arrival_rates_per_second": [
+      3,
+      5,
+      10
+    ],
+    "balanced_supply_demand": true,
+    "arrival_rate_std_ratio": 0.55
+  },
+  "patience": {
+    "patience_known_by_algorithms": true,
+    "delay_patience_distribution": "Truncated normal N(18,5^2), clipped to [1,60] seconds",
+    "waiting_patience_distribution": "Truncated normal N(210,70^2), clipped to [30,600] seconds",
+    "rule_1": "Passengers close to exceeding delay patience are added to the matching pool.",
+    "rule_2": "If pickup time exceeds waiting patience after matching, the match is rejected and both passenger and driver remain in the pool."
+  },
+  "algorithms": [
+    "Greedy",
+    "KM",
+    "GS",
+    "RL-Selector"
+  ],
+  "rl": {
+    "selector": "DQN-style algorithm selector",
+    "action_space": [
+      "Greedy",
+      "KM",
+      "GS"
+    ],
+    "state_features": [
+      "current passenger count",
+      "current driver count",
+      "supply-demand ratio",
+      "average candidate passenger-driver distance",
+      "standard deviation of candidate passenger-driver distances",
+      "passenger arrival rate",
+      "driver arrival rate"
+    ]
+  },
+  "objective": {
+    "base_reward_V": 600,
+    "runtime_penalty_lambda": 60,
+    "formula": "R_t = sum_i sum_j a_ij r_i,t + sum_i r'_i,t - lambda * T_tilde(A_t)"
+  }
+}

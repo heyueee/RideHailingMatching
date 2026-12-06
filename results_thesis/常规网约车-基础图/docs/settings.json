@@ -1,0 +1,30 @@
+{
+  "map_size_km": [
+    4,
+    4
+  ],
+  "grid_size": [
+    100,
+    100
+  ],
+  "distribution": "uniform random",
+  "distance_metric": "Manhattan distance",
+  "vehicle_speed_kmh": 25,
+  "delay_time_s": 10,
+  "delay_patience": "Truncated Normal N(18, 5^2), clipped to [1,60]",
+  "waiting_patience": "Truncated Normal N(210, 70^2), clipped to [30,600]",
+  "runtime_penalty_lambda": 60,
+  "objective": "R_t = sum a_ij r_i,t + sum r'_i,t - lambda * T_tilde(A_t)",
+  "arrival_rates_equal": [
+    3,
+    5,
+    10
+  ],
+  "arrival_rate_noise_std_ratio": 0.55,
+  "algorithms": [
+    "Greedy",
+    "KM",
+    "GS"
+  ],
+  "selector": "RL-Selector (DQN-style algorithm selector)"
+}

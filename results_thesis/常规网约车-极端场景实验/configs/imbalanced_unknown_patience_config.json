@@ -1,0 +1,35 @@
+{
+  "patience_setting": "unknown to matching algorithms",
+  "unchanged_parameters": {
+    "map_size": "4km x 4km",
+    "grid": "100 x 100",
+    "spatial_distribution": "uniform random",
+    "vehicle_speed": "25 km/h",
+    "distance_metric": "Manhattan distance",
+    "delay_time": "10 s",
+    "delay_patience": "Truncated normal N(18,5^2), clipped to [1,60] s",
+    "waiting_patience": "Truncated normal N(210,70^2), clipped to [30,600] s",
+    "base_reward_V": 600,
+    "runtime_penalty_lambda": 60,
+    "arrival_noise_std_ratio": 0.55
+  },
+  "imbalanced_scenarios": [
+    {
+      "name": "passenger_dominant",
+      "passenger_arrival_rate": 10,
+      "driver_arrival_rate": 3
+    },
+    {
+      "name": "driver_dominant",
+      "passenger_arrival_rate": 3,
+      "driver_arrival_rate": 10
+    }
+  ],
+  "algorithms": [
+    "Greedy",
+    "KM",
+    "GS",
+    "RL-Selector"
+  ],
+  "core_metric": "average objective value from thesis objective"
+}

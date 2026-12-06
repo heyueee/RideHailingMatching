@@ -1,0 +1,43 @@
+{
+  "seed": 20260602,
+  "algorithms": [
+    "PoolGreedy",
+    "PoolKM",
+    "PoolGS"
+  ],
+  "method": "RL-Selector-Warm",
+  "runtime_penalty_lambda": 35.0,
+  "runtime_penalty_normalization": "T_norm(A)=(T(A)-T_min)/(T_max-T_min+eps) within each decision window",
+  "base_reward": 600.0,
+  "episodes": 10000,
+  "warm_start_episodes": 2500,
+  "test_windows": 500,
+  "balanced_rates": [
+    3,
+    5,
+    10
+  ],
+  "imbalanced_scenarios": {
+    "peak": {
+      "passenger_rate": 10,
+      "driver_rate": 3
+    },
+    "offpeak": {
+      "passenger_rate": 3,
+      "driver_rate": 10
+    }
+  },
+  "feature_sets": {
+    "F1_count": "counts only",
+    "F2_count_spatial": "counts + spatial distance features",
+    "F3_full_carpool": "counts + spatial + passenger similarity + detour + patience state",
+    "F4_no_similarity": "full features without passenger similarity"
+  },
+  "ablation_items": [
+    "full_warm_start",
+    "w_o_warm_start",
+    "w_o_runtime",
+    "w_o_similarity_feature",
+    "patience_known_full"
+  ]
+}

@@ -1,0 +1,7 @@
+arrival_rate,model,response_rate,success_rate,avg_waiting_time_s,avg_runtime_ms,avg_objective_eval_lambda60
+3,Full Model,0.737,0.664,89.12,78.09,328.9
+5,Full Model,0.753,0.719,70.11,329.35,374.93
+10,Full Model,0.761,0.778,56.12,1396.52,418.87
+3,w/o Runtime Penalty,0.737,0.669,87.8,121.36,326.74
+5,w/o Runtime Penalty,0.753,0.723,69.2,523.72,371.88
+10,w/o Runtime Penalty,0.761,0.782,55.6,2392.48,414.02
